@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "Cita el artículo base y esta versión del software cuando utilices el repositorio."
+title: "NeuroSpikeSorting-UMAP"
+type: software
+authors:
+  - family-names: Bustos
+    given-names: Bruno
+    email: 78177589+BrunoBustos96@users.noreply.github.com
+references:
+  - type: article
+    title: "Efficient and reliable spike sorting from neural recordings with UMAP-based unsupervised nonlinear dimensionality reduction"
+    authors:
+      - family-names: Suárez-Barrera
+        given-names: D
+      - family-names: Bayones
+        given-names: L
+      - family-names: Encinas-Rodríguez
+        given-names: N
+      - family-names: Parra
+        given-names: S
+      - family-names: Monroy
+        given-names: V
+      - family-names: Pujalte
+        given-names: S
+      - family-names: Andrade-Ortega
+        given-names: B
+      - family-names: Díaz
+        given-names: H
+      - family-names: Alvarez
+        given-names: M
+      - family-names: Zainos
+        given-names: A
+      - family-names: Franci
+        given-names: A
+      - family-names: Rossi-Pool
+        given-names: R
+    year: 2025
+    journal: "PLOS Biology"
+    volume: 23
+    issue: 11
+    article-number: e3003527
+    doi: 10.1371/journal.pbio.3003527
