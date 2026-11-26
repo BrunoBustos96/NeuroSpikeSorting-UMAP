@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""Rechaza objetos preparados para commit mayores de 50 MB decimales."""
+
+import subprocess
+import sys
+
+LIMIT = 50_000_000
+paths = subprocess.check_output(
+    ["git", "diff", "--cached", "--name-only", "--diff-filter=ACM", "-z"]
+).split(b"\0")
+oversized = []
+for raw_path in paths:
+    if not raw_path:
+        continue
+    path = raw_path.decode(sys.getfilesystemencoding(), errors="surrogateescape")
+    result = subprocess.run(
+        ["git", "cat-file", "-s", f":{path}"],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    size = int(result.stdout.strip())
+    if size > LIMIT:
+        oversized.append((path, size))
+
+if oversized:
+    print("Commit rechazado: hay archivos preparados mayores de 50 MB:")
+    for path, size in oversized:
+        print(f"  {path}: {size / 1_000_000:.2f} MB")
+    sys.exit(1)

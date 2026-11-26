@@ -2,9 +2,13 @@
 venv/
 logs/
 deprecated/
+README_SETUP.md
+ANALISIS_HOMEBREW.md
+apple_silicon_config.py
 __pycache__/
 **/__pycache__/
 **/.DS_Store
+docs/documento_neuroeducacion_*.docx
 config/rutas.toml
 
 # Bibliotecas Blackrock con licencia pendiente
@@ -18,6 +22,7 @@ scripts/brMiscFxns.py
 /data/00_originales/*
 !/data/00_originales/LEEME.md
 !/data/00_originales/.gitkeep
+!/data/00_originales/_procedencia.json
 
 !/data/02_resultados_primarios/
 /data/02_resultados_primarios/*
@@ -26,6 +31,7 @@ scripts/brMiscFxns.py
 !/data/02_resultados_primarios/2026/*/
 /data/02_resultados_primarios/2026/*/*
 !/data/02_resultados_primarios/2026/*/psychometrics.csv
+!/data/02_resultados_primarios/_procedencia.json
 
 !/data/03_datos_analiticos/
 /data/03_datos_analiticos/*
@@ -38,18 +44,18 @@ scripts/brMiscFxns.py
 /data/03_datos_analiticos/2026/*
 !/data/03_datos_analiticos/2026/_summary/
 !/data/03_datos_analiticos/2026/_behavior/
-!/data/03_datos_analiticos/2026/_dashboard/
 !/data/03_datos_analiticos/2026/_audit_publicable/
 !/data/03_datos_analiticos/2026/_ml/
+!/data/03_datos_analiticos/2026/spikes_por_sesion/
+/data/03_datos_analiticos/2026/_ml/*
 /data/03_datos_analiticos/2026/_summary/**
 /data/03_datos_analiticos/2026/_behavior/**
-/data/03_datos_analiticos/2026/_dashboard/**
 /data/03_datos_analiticos/2026/_audit_publicable/**
 !/data/03_datos_analiticos/2026/_summary/**
 !/data/03_datos_analiticos/2026/_behavior/**
-!/data/03_datos_analiticos/2026/_dashboard/**
 !/data/03_datos_analiticos/2026/_audit_publicable/**
 !/data/03_datos_analiticos/2026/_ml/*.parquet
+!/data/03_datos_analiticos/2026/spikes_por_sesion/*.parquet
 
 # Resultados regenerables no publicados
 **/Waveforms.csv

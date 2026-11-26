@@ -1,0 +1,15 @@
+# Versiones del entorno local de referencia (Python 3.11).
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+matplotlib==3.10.9
+seaborn==0.13.2
+PyWavelets==1.9.0
+umap-learn==0.5.12
+hdbscan==0.8.43
+numba==0.65.1
+scikit-learn==1.8.0
+pyarrow==26.0.1
+Pillow==12.2.0
+PyQt5==5.15.11
+QtPy==2.4.3

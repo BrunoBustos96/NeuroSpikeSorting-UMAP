@@ -9,7 +9,8 @@ import pandas as pd
 
 
 BASE_DIR = Path(__file__).resolve().parents[1]
-PROCESSED_ROOT = BASE_DIR / "data_processed" / "2026"
+from rutas_pipeline import RESULTS_ROOT
+PROCESSED_ROOT = RESULTS_ROOT / "2026"
 SAMPLING_RATE = 30000.0
 EXTRACTION_VERSION = "fixed_first_tap_window_v2"
 

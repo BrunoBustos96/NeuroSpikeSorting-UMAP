@@ -21,8 +21,9 @@ import matplotlib.pyplot as plt
 
 
 BASE_DIR = Path(__file__).resolve().parents[1]
-PROCESSED_ROOT = BASE_DIR / "data_processed"
-DATA_ROOT = BASE_DIR / "data"
+from rutas_pipeline import ANALYTICS_ROOT, RESULTS_ROOT
+PROCESSED_ROOT = RESULTS_ROOT
+DATA_ROOT = ANALYTICS_ROOT
 
 CONDITION_ORDER = ["PSC_550", "PSC_550_solo", "PSC_850", "RIU_550", "RIU_850"]
 CONDITION_COLORS = {
@@ -41,7 +42,11 @@ def processed_sessions(root):
 
 
 def rel(path):
-    return str(path.relative_to(PROCESSED_ROOT))
+    path = Path(path)
+    try:
+        return str(path.relative_to(RESULTS_ROOT))
+    except ValueError:
+        return str(path.relative_to(ANALYTICS_ROOT))
 
 
 def safe_name(value):
@@ -49,7 +54,7 @@ def safe_name(value):
 
 
 def load_manifest_designs(year):
-    manifest_path = DATA_ROOT / year / f"manifest_categorias_{year}.csv"
+    manifest_path = DATA_ROOT / year / "_audit" / f"manifest_categorias_{year}.csv"
     if not manifest_path.exists():
         return {}
     df = pd.read_csv(manifest_path)
@@ -744,8 +749,8 @@ def plot_global_asynchrony_polar(asynchrony, out_dir):
 
 
 def write_outputs(year):
-    year_root = PROCESSED_ROOT / year
-    out_dir = year_root / "_behavior"
+    year_root = RESULTS_ROOT / year
+    out_dir = ANALYTICS_ROOT / year / "_behavior"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     all_trials = []

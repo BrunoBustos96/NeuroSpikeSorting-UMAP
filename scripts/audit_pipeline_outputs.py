@@ -18,8 +18,8 @@ from PIL import Image, ImageStat
 
 
 BASE_DIR = Path(__file__).resolve().parents[1]
-PROCESSED_ROOT = BASE_DIR / "data_processed"
-RAW_ROOT = BASE_DIR / "data"
+from rutas_pipeline import ANALYTICS_ROOT, RAW_ROOT, RESULTS_ROOT
+from canales import es_canal_neural
 
 
 def read_csv(path, usecols=None):
@@ -87,7 +87,8 @@ def audit_pngs(paths):
 
 def main():
     year = os.environ.get("PIPELINE_SUMMARY_YEAR", "2026").strip()
-    year_root = PROCESSED_ROOT / year
+    year_root = ANALYTICS_ROOT / year
+    results_year_root = RESULTS_ROOT / year
     summary_dir = year_root / "_summary"
     behavior_dir = year_root / "_behavior"
     ml_dir = year_root / "_ml"
@@ -134,6 +135,19 @@ def main():
     )
     pca_audit = read_csv(ml_dir / "population_pca_audit.csv")
 
+    analyzed_electrodes = set()
+    if "Electrode" in neuron_df.columns:
+        analyzed_electrodes.update(neuron_df["Electrode"].dropna().astype(str))
+    for frame_path in [ml_dir / "neuron_trial_features.csv", ml_dir / "neural_sequence_unit_phase.csv"]:
+        if frame_path.exists():
+            columns = pd.read_csv(frame_path, nrows=0).columns
+            if "Electrode" in columns:
+                analyzed_electrodes.update(pd.read_csv(frame_path, usecols=["Electrode"])["Electrode"].dropna().astype(str))
+    non_neural_electrodes = sorted(electrode for electrode in analyzed_electrodes if not es_canal_neural(electrode))
+    if non_neural_electrodes:
+        issues.append(f"Analyzed outputs contain non-neural ElectrodeID values (>128 or invalid): {non_neural_electrodes[:20]}")
+    lines.append(f"- ElectrodeIDs >128 in analyzed outputs: {non_neural_electrodes if non_neural_electrodes else 'none'}")
+
     lines.append("")
     lines.append("## Core Counts")
     if not session_df.empty:
@@ -167,7 +181,7 @@ def main():
             "SizeBytes": ns6_path.stat().st_size,
             "HasProcessedSession": bool(len(summary_row)),
             "NRasters": int(pd.to_numeric(summary_row.iloc[0].get("n_rasters", 0), errors="coerce") or 0) if len(summary_row) else 0,
-            "ExtractionMarkers": len(list((year_root / session_name / "LFP_Analysis").glob("e*/extraction_complete.txt"))) if (year_root / session_name / "LFP_Analysis").exists() else 0,
+            "ExtractionMarkers": len(list((results_year_root / session_name / "LFP_Analysis").glob("e*/extraction_complete.txt"))) if (results_year_root / session_name / "LFP_Analysis").exists() else 0,
         })
     source_inventory = pd.DataFrame(source_rows)
     if not source_inventory.empty:

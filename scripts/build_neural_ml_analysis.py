@@ -29,7 +29,9 @@ from sklearn.preprocessing import StandardScaler
 
 
 BASE_DIR = Path(__file__).resolve().parents[1]
-PROCESSED_ROOT = BASE_DIR / "data_processed"
+from rutas_pipeline import ANALYTICS_ROOT, RESULTS_ROOT
+from canales import es_canal_neural
+PROCESSED_ROOT = RESULTS_ROOT
 OUTPUT_FOLDER = "Unsupervised_UMAP"
 
 CONDITION_ORDER = ["PSC_550", "PSC_550_solo", "PSC_850", "RIU_550", "RIU_850"]
@@ -107,6 +109,10 @@ def electrode_from_path(path):
     return path.parents[1].name
 
 
+def neural_unit_paths(year_root, pattern):
+    return [path for path in sorted(year_root.glob(pattern)) if es_canal_neural(electrode_from_path(path))]
+
+
 def safe_ratio_index(a, b):
     return (a - b) / (abs(a) + abs(b) + EPS)
 
@@ -153,7 +159,7 @@ def add_epoch_order(df):
 
 
 def load_neuron_trial_features(year_root):
-    paths = sorted(year_root.glob(f"*/**/{OUTPUT_FOLDER}/Neuron_*_EpochMetrics.csv"))
+    paths = neural_unit_paths(year_root, f"*/**/{OUTPUT_FOLDER}/Neuron_*_EpochMetrics.csv")
     session_design_map = load_session_design_map(year_root)
     frames = []
     for idx, path in enumerate(paths, start=1):
@@ -283,7 +289,7 @@ def build_selectivity(features):
 
 
 def build_latency_table(year_root):
-    paths = sorted(year_root.glob(f"*/**/{OUTPUT_FOLDER}/Neuron_*_TapAlignedPSTH.csv"))
+    paths = neural_unit_paths(year_root, f"*/**/{OUTPUT_FOLDER}/Neuron_*_TapAlignedPSTH.csv")
     session_design_map = load_session_design_map(year_root)
     rows = []
     for path in paths:
@@ -352,7 +358,7 @@ def boolish(value):
 
 
 def build_normalized_sequences(year_root, n_phase_bins=40):
-    paths = sorted(year_root.glob(f"*/**/{OUTPUT_FOLDER}/Neuron_*_Data.csv"))
+    paths = neural_unit_paths(year_root, f"*/**/{OUTPUT_FOLDER}/Neuron_*_Data.csv")
     session_design_map = load_session_design_map(year_root)
     accum = {}
     for idx, path in enumerate(paths, start=1):
@@ -755,7 +761,7 @@ def build_unit_quality(epoch_summary, year_root):
         )
         .reset_index()
     )
-    summary_path = year_root / "_summary" / "neuron_outputs.csv"
+    summary_path = ANALYTICS_ROOT / year_root.name / "_summary" / "neuron_outputs.csv"
     if summary_path.exists():
         neuron_outputs = pd.read_csv(summary_path)
         neuron_outputs["UnitId"] = (
@@ -2746,8 +2752,8 @@ def rebuild_session_statistics_from_existing(out_dir):
 
 def main():
     year = os.environ.get("PIPELINE_SUMMARY_YEAR", "2026").strip()
-    year_root = PROCESSED_ROOT / year
-    out_dir = year_root / "_ml"
+    year_root = RESULTS_ROOT / year
+    out_dir = ANALYTICS_ROOT / year / "_ml"
     out_dir.mkdir(parents=True, exist_ok=True)
     if boolish(os.environ.get("PIPELINE_ML_REUSE_EXISTING", "0")):
         rebuild_session_statistics_from_existing(out_dir)

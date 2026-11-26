@@ -9,9 +9,10 @@ import pandas as pd
 
 
 BASE_DIR = Path(__file__).resolve().parents[1]
+from rutas_pipeline import ANALYTICS_ROOT
 YEAR = "2026"
-MANIFEST = BASE_DIR / "data" / YEAR / f"manifest_categorias_{YEAR}.csv"
-SUMMARY = BASE_DIR / "data_processed" / YEAR / "_summary" / "session_summary.csv"
+MANIFEST = ANALYTICS_ROOT / YEAR / "_audit" / f"manifest_categorias_{YEAR}.csv"
+SUMMARY = ANALYTICS_ROOT / YEAR / "_summary" / "session_summary.csv"
 CONDITIONS = ["PSC_550", "PSC_850", "RIU_550", "RIU_850"]
 COUNT_COLS = CONDITIONS + ["PSC_550_solo"]
 

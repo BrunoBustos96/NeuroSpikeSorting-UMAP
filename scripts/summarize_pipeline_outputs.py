@@ -12,8 +12,10 @@ import pandas as pd
 
 
 BASE_DIR = Path(__file__).resolve().parents[1]
-PROCESSED_ROOT = BASE_DIR / "data_processed"
-DATA_ROOT = BASE_DIR / "data"
+from rutas_pipeline import ANALYTICS_ROOT, RESULTS_ROOT
+from canales import es_canal_neural
+PROCESSED_ROOT = RESULTS_ROOT
+DATA_ROOT = ANALYTICS_ROOT
 OUTPUT_FOLDER = "Unsupervised_UMAP"
 WINDOW_PRE_SECONDS = 4.0
 POST_LAST_STIMULUS_SECONDS = 0.5
@@ -37,8 +39,12 @@ def count_files(session_dir, pattern):
     return len(list(session_dir.glob(pattern)))
 
 
+def neural_unit_paths(session_dir, pattern):
+    return [path for path in sorted(session_dir.glob(pattern)) if es_canal_neural(path.parent.parent.name)]
+
+
 def load_manifest(year):
-    manifest_path = DATA_ROOT / year / f"manifest_categorias_{year}.csv"
+    manifest_path = DATA_ROOT / year / "_audit" / f"manifest_categorias_{year}.csv"
     if not manifest_path.exists():
         return {}
     df = pd.read_csv(manifest_path)
@@ -261,10 +267,10 @@ def summarize_session(session_dir, manifest):
         "ManifestRIU850": manifest_row.get("ManifestRIU850", ""),
         "ManifestPSC550Solo": manifest_row.get("ManifestPSC550Solo", ""),
         "n_trials": len(psy),
-        "n_rasters": count_files(session_dir, f"*/{OUTPUT_FOLDER}/Neuron_*_RasterPSTH.png"),
-        "n_activity_metrics": count_files(session_dir, f"*/{OUTPUT_FOLDER}/Neuron_*_ActivityMetrics.png"),
-        "n_epoch_metrics": count_files(session_dir, f"*/{OUTPUT_FOLDER}/Neuron_*_EpochMetrics.csv"),
-        "n_tap_psth": count_files(session_dir, f"*/{OUTPUT_FOLDER}/Neuron_*_TapAlignedPSTH.csv"),
+        "n_rasters": len(neural_unit_paths(session_dir, f"*/{OUTPUT_FOLDER}/Neuron_*_RasterPSTH.png")),
+        "n_activity_metrics": len(neural_unit_paths(session_dir, f"*/{OUTPUT_FOLDER}/Neuron_*_ActivityMetrics.png")),
+        "n_epoch_metrics": len(neural_unit_paths(session_dir, f"*/{OUTPUT_FOLDER}/Neuron_*_EpochMetrics.csv")),
+        "n_tap_psth": len(neural_unit_paths(session_dir, f"*/{OUTPUT_FOLDER}/Neuron_*_TapAlignedPSTH.csv")),
     }
 
     condition_rows = []
@@ -273,7 +279,7 @@ def summarize_session(session_dir, manifest):
 
     neuron_rows = []
     condition_neuron_rows = []
-    for raster in sorted(session_dir.glob(f"*/{OUTPUT_FOLDER}/Neuron_*_RasterPSTH.png")):
+    for raster in neural_unit_paths(session_dir, f"*/{OUTPUT_FOLDER}/Neuron_*_RasterPSTH.png"):
         output_dir = raster.parent
         electrode = output_dir.parent.name
         neuron = raster.name.replace("Neuron_", "").replace("_RasterPSTH.png", "")
@@ -317,8 +323,8 @@ def summarize_session(session_dir, manifest):
 
 def main():
     year = os.environ.get("PIPELINE_SUMMARY_YEAR", "2026").strip()
-    root = PROCESSED_ROOT / year
-    out_dir = root / "_summary"
+    root = RESULTS_ROOT / year
+    out_dir = ANALYTICS_ROOT / year / "_summary"
     out_dir.mkdir(parents=True, exist_ok=True)
     manifest = load_manifest(year)
 

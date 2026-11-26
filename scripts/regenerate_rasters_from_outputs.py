@@ -21,7 +21,8 @@ from matplotlib.lines import Line2D
 
 
 BASE_DIR = Path(__file__).resolve().parents[1]
-PROCESSED_ROOT = BASE_DIR / "data_processed"
+from rutas_pipeline import RESULTS_ROOT
+PROCESSED_ROOT = RESULTS_ROOT
 OUTPUT_FOLDER = "Unsupervised_UMAP"
 
 ALIGN_EVENT = "First Tap"

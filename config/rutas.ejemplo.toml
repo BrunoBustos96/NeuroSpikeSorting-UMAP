@@ -1,0 +1,5 @@
+[rutas]
+# Rutas locales absolutas o relativas a la raíz del repositorio.
+raw_root = "data/00_originales"
+results_root = "data/02_resultados_primarios"
+analytics_root = "data/03_datos_analiticos"

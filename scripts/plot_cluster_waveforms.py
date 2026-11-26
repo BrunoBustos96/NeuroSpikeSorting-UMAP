@@ -16,6 +16,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from rutas_pipeline import RESULTS_ROOT
 
 
 def find_processed_electrode(session_dir, electrode_name):
@@ -95,7 +96,7 @@ def plot_waveforms(waveforms, labels, electrode_name, output_path, show_mean=Tru
 
 def main():
     parser = argparse.ArgumentParser(description='Grafica waveforms de clusters para un electrodo procesado.')
-    parser.add_argument('--processed-root', default='data_processed', help='Carpeta base de datos procesados')
+    parser.add_argument('--processed-root', default=str(RESULTS_ROOT), help='Carpeta base de datos procesados')
     parser.add_argument('--session', required=True, help='Nombre de la sesión en data_processed')
     parser.add_argument('--electrode', required=True, help='Nombre del electrodo, p.ej. e128')
     parser.add_argument('--output', default=None, help='Ruta de salida para la imagen PNG')

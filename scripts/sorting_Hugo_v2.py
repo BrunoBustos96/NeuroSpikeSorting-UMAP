@@ -47,8 +47,7 @@ plt.switch_backend('Agg')
 # =============================================================================
 
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-RAW_ROOT = os.path.join(BASE_DIR, 'data')
-PROCESSED_ROOT = os.path.join(BASE_DIR, 'data_processed')
+from rutas_pipeline import RAW_ROOT, RESULTS_ROOT as PROCESSED_ROOT
 OUTPUT_FOLDER = "Unsupervised_UMAP"
 SESSION_FILTER = os.environ.get("PIPELINE_SESSION_FILTER", "").strip()
 RUN_EXTRACT = os.environ.get("PIPELINE_RUN_EXTRACT", "1").strip() != "0"

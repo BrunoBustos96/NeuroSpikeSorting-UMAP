@@ -18,7 +18,9 @@ import matplotlib.pyplot as plt
 
 
 BASE_DIR = Path(__file__).resolve().parents[1]
-PROCESSED_ROOT = BASE_DIR / "data_processed"
+from rutas_pipeline import ANALYTICS_ROOT, RESULTS_ROOT
+from canales import es_canal_neural
+PROCESSED_ROOT = ANALYTICS_ROOT
 OUTPUT_FOLDER = "Unsupervised_UMAP"
 
 
@@ -52,8 +54,11 @@ def dashboard_rel(path, year):
     text = str(path)
     prefix = f"{year}/"
     if text.startswith(prefix):
-        text = text[len(prefix):]
-    return "../" + text
+        relative = Path(text[len(prefix):])
+        if relative.parts and relative.parts[0].startswith("_"):
+            return "../" + relative.as_posix()
+        return "../../../02_resultados_primarios/" + prefix + relative.as_posix()
+    return text
 
 def as_bool(value):
     if isinstance(value, str):
@@ -133,6 +138,7 @@ def load_tables(year):
     session_df = pd.read_csv(summary_dir / "session_summary.csv")
     condition_df = pd.read_csv(summary_dir / "condition_trial_summary.csv")
     neurons_df = pd.read_csv(summary_dir / "neuron_outputs.csv")
+    neurons_df = neurons_df.loc[pd.to_numeric(neurons_df["Electrode"].str.lstrip("e"), errors="coerce").map(es_canal_neural)]
     condition_neural_path = summary_dir / "condition_neural_summary.csv"
     condition_neural_df = pd.read_csv(condition_neural_path) if condition_neural_path.exists() else pd.DataFrame()
     return session_df, condition_df, neurons_df, condition_neural_df
@@ -367,7 +373,7 @@ def integration_records(ml_features_df, condition_neural_df):
 
 
 def write_dashboard(year, sessions, conditions, neurons, timing, serial, behavior_figures, global_summary, global_figures, ml_features, integration, integration_summary, neural_ml):
-    out_dir = PROCESSED_ROOT / year / "_dashboard"
+    out_dir = ANALYTICS_ROOT / year / "_dashboard"
     out_dir.mkdir(parents=True, exist_ok=True)
     payload = {
         "sessions": sessions,
@@ -946,7 +952,7 @@ def write_dashboard(year, sessions, conditions, neurons, timing, serial, behavio
 
 def main():
     year = os.environ.get("PIPELINE_SUMMARY_YEAR", "2026").strip()
-    year_root = PROCESSED_ROOT / year
+    year_root = RESULTS_ROOT / year
     session_df, condition_df, neurons_df, condition_neural_df = load_tables(year)
     timing_df, serial_df, figures_df, global_summary_df, global_figures_df, ml_features_df = load_behavior_tables(year)
     (
