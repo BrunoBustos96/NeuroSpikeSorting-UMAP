@@ -1,0 +1,2052 @@
+{
+  "etapa": "00_originales",
+  "fecha": "2026-11-26",
+  "commit_codigo": "a6c475f7a02c8b501bf63d3ef4f0f47697370404",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "umap-learn": "0.5.12",
+    "hdbscan": "0.8.43",
+    "numba": "0.65.1",
+    "PyWavelets": "1.9.0",
+    "pyarrow": "26.0.1",
+    "Pillow": "12.2.0"
+  },
+  "conteos": {
+    "sesiones": 112,
+    "archivos_crudos": 225,
+    "nev": 112,
+    "mat": 112,
+    "ns6": 1
+  },
+  "md5_calculado": true,
+  "razon_md5": "MD5 por archivo crudo disponible y checksum de sesión derivado de rutas relativas más MD5 individuales; no incluye archivos NS6 2026 ausentes.",
+  "archivos": [
+    {
+      "relative_path": "01102024_Gil_4_PSC_RIU_LAP_001/01102024_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 97151352,
+      "md5": "a1bbdf66a7b11aee44215987ead0c929"
+    },
+    {
+      "relative_path": "01102024_Gil_4_PSC_RIU_LAP_001/01102024_Gil_4_PSC_RIU_LAP_001.ns6",
+      "size_bytes": 17837670765,
+      "md5": "d94b941cd5e2a4dabc1e4d5fc20ad144"
+    },
+    {
+      "relative_path": "01102024_Gil_4_PSC_RIU_LAP_001/conv_01102024_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 2817469,
+      "md5": "ec1ef065b6c3b4af79d4f106bf00cef7"
+    },
+    {
+      "relative_path": "2026/20260227_Gil_4_PSC_RIU_LAP_001/20260227_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 8999080,
+      "md5": "fe57e3221693364637e9beed03bdae78"
+    },
+    {
+      "relative_path": "2026/20260227_Gil_4_PSC_RIU_LAP_001/conv_20260227_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 103068,
+      "md5": "0824d0bd48539be2c50a64829eeeb9e9"
+    },
+    {
+      "relative_path": "2026/20260227_Gil_4_PSC_RIU_LAP_002/20260227_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 20767720,
+      "md5": "92a5cf4539508183487549a1a8df8279"
+    },
+    {
+      "relative_path": "2026/20260227_Gil_4_PSC_RIU_LAP_002/conv_20260227_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 344435,
+      "md5": "1a800d1a12c1231def6361254e030716"
+    },
+    {
+      "relative_path": "2026/20260227_Gil_4_PSC_RIU_LAP_003/20260227_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 30594576,
+      "md5": "a2dddde72f1aa3640a6057c60758f28d"
+    },
+    {
+      "relative_path": "2026/20260227_Gil_4_PSC_RIU_LAP_003/conv_20260227_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 373285,
+      "md5": "c580e5ac3d501fb1ecf6836ee0761e48"
+    },
+    {
+      "relative_path": "2026/20260227_Gil_4_PSC_RIU_LAP_004/20260227_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 8361040,
+      "md5": "8be320736d0ae6e150d5661444c36813"
+    },
+    {
+      "relative_path": "2026/20260227_Gil_4_PSC_RIU_LAP_004/conv_20260227_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 137500,
+      "md5": "864e45bd7d7cb8cb37cfaf4f458ba073"
+    },
+    {
+      "relative_path": "2026/20260227_Gil_4_PSC_RIU_LAP_005/20260227_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 6865000,
+      "md5": "36c6191215cbd519b556c42b067328da"
+    },
+    {
+      "relative_path": "2026/20260227_Gil_4_PSC_RIU_LAP_005/conv_20260227_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 133284,
+      "md5": "eeb17fb3a90383b878d83054b3bea604"
+    },
+    {
+      "relative_path": "2026/20260227_Gil_4_PSC_RIU_LAP_006/20260227_Gil_4_PSC_RIU_LAP_006.nev",
+      "size_bytes": 44360952,
+      "md5": "dcd05d11db3fa250589a075fa82379e5"
+    },
+    {
+      "relative_path": "2026/20260227_Gil_4_PSC_RIU_LAP_006/conv_20260227_Gil_4_PSC_RIU_LAP_006.mat",
+      "size_bytes": 358944,
+      "md5": "cca626b298334a200a0748bb01bc9022"
+    },
+    {
+      "relative_path": "2026/20260303_Gil_1_PSC_LAP_003/20260303_Gil_1_PSC_LAP_003.nev",
+      "size_bytes": 47875840,
+      "md5": "29cad3c9a46a9fac80ec50619de55784"
+    },
+    {
+      "relative_path": "2026/20260303_Gil_1_PSC_LAP_003/conv_20260303_Gil_1_PSC_LAP_003.mat",
+      "size_bytes": 298919,
+      "md5": "85bbe894015eb1dbedca73ab668e3a5d"
+    },
+    {
+      "relative_path": "2026/20260303_Gil_4_PSC_RIU_LAP_001/20260303_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 546165424,
+      "md5": "6f343d133da484124bb3854a8b635477"
+    },
+    {
+      "relative_path": "2026/20260303_Gil_4_PSC_RIU_LAP_001/conv_20260303_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 3424744,
+      "md5": "a1d2424711dde8925559a2c3c70202b0"
+    },
+    {
+      "relative_path": "2026/20260303_Gil_4_PSC_RIU_LAP_002/20260303_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 142428376,
+      "md5": "ade745bc8815180bd3bfb1ca5242eada"
+    },
+    {
+      "relative_path": "2026/20260303_Gil_4_PSC_RIU_LAP_002/conv_20260303_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 107968,
+      "md5": "4aea3f3c19a1c9f12ae47f341e9489da"
+    },
+    {
+      "relative_path": "2026/20260304_Gil_4_PSC_RIU_LAP_001/20260304_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 33538296,
+      "md5": "4e6679bba9f753d872288f25548b5312"
+    },
+    {
+      "relative_path": "2026/20260304_Gil_4_PSC_RIU_LAP_001/conv_20260304_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 139859,
+      "md5": "6d87e86797b905256111dcb4d25640cb"
+    },
+    {
+      "relative_path": "2026/20260304_Gil_4_PSC_RIU_LAP_002/20260304_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 10795472,
+      "md5": "99244e9d86ce1d07aa8aca6147482f42"
+    },
+    {
+      "relative_path": "2026/20260304_Gil_4_PSC_RIU_LAP_002/conv_20260304_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 124145,
+      "md5": "b3a79951bcbaf00b9882872a626e3f5e"
+    },
+    {
+      "relative_path": "2026/20260304_Gil_4_PSC_RIU_LAP_003/20260304_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 17338632,
+      "md5": "72ee2ebe168bc60daa2eaabe4143736b"
+    },
+    {
+      "relative_path": "2026/20260304_Gil_4_PSC_RIU_LAP_003/conv_20260304_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 214776,
+      "md5": "4587ecc6fcac55cc4219f9acbbcea5f6"
+    },
+    {
+      "relative_path": "2026/20260304_Gil_4_PSC_RIU_LAP_004/20260304_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 30308576,
+      "md5": "9e60e970541fffb2832c21d339bb2e9b"
+    },
+    {
+      "relative_path": "2026/20260304_Gil_4_PSC_RIU_LAP_004/conv_20260304_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 433151,
+      "md5": "34bb5c2dd1081b53bd08009906f082b2"
+    },
+    {
+      "relative_path": "2026/20260304_Gil_4_PSC_RIU_LAP_005/20260304_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 96802432,
+      "md5": "ca63e9057053bbb0c606fbb51c71cff5"
+    },
+    {
+      "relative_path": "2026/20260304_Gil_4_PSC_RIU_LAP_005/conv_20260304_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 2177227,
+      "md5": "532a0557f6094e885a02d6b461cec2c7"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_001/20260305_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 31095960,
+      "md5": "d62673be080d9b9cacbbdc065332bcc2"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_001/conv_20260305_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 427234,
+      "md5": "45df047110d97dbc5d4bb60e2677cc81"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_002/20260305_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 6808008,
+      "md5": "cc698e81b9b14f1edc2302c7d8ee464a"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_002/conv_20260305_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 103574,
+      "md5": "d465863a3bf92d6c73f98ebb98e14368"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_003/20260305_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 46046792,
+      "md5": "c2aa9fa090f12cee54c37fb980815072"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_003/conv_20260305_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 679883,
+      "md5": "14b239bf728287d69341ddc4bd511a8e"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_004/20260305_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 121928416,
+      "md5": "33dce365528eb12d5f5ecd36c74a3caa"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_004/conv_20260305_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 1993701,
+      "md5": "e8232a423bdb2822fcd7ec00c0a5fbe9"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_005/20260305_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 112444344,
+      "md5": "6eeba1ad798b69baa438087d0318ab81"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_005/conv_20260305_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 1823264,
+      "md5": "4badb9528f8b37eb61216a7124fbea7a"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_006/20260305_Gil_4_PSC_RIU_LAP_006.nev",
+      "size_bytes": 117072656,
+      "md5": "07d1cb905599b8d4baac0f7cd0d76cff"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_006/conv_20260305_Gil_4_PSC_RIU_LAP_006.mat",
+      "size_bytes": 1776659,
+      "md5": "ee6fb296933f30afe7ebf9b4bc56f6ef"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_007/20260305_Gil_4_PSC_RIU_LAP_007.nev",
+      "size_bytes": 96808880,
+      "md5": "7d247391962645364dd7e72c2b3353e0"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_007/conv_20260305_Gil_4_PSC_RIU_LAP_007.mat",
+      "size_bytes": 1466476,
+      "md5": "33a60cb58a6d5080b1a3ac2882344dec"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_008/20260305_Gil_4_PSC_RIU_LAP_008.nev",
+      "size_bytes": 111382088,
+      "md5": "9c75becbdc288253b22f02fade74bb7e"
+    },
+    {
+      "relative_path": "2026/20260305_Gil_4_PSC_RIU_LAP_008/conv_20260305_Gil_4_PSC_RIU_LAP_008.mat",
+      "size_bytes": 1812149,
+      "md5": "f415a93545b23638cc61daaaf69a6285"
+    },
+    {
+      "relative_path": "2026/20260306_Gil_4_PSC_RIU_LAP_001/20260306_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 55650880,
+      "md5": "ee7c58f394e520b4120313ef8cd90dbc"
+    },
+    {
+      "relative_path": "2026/20260306_Gil_4_PSC_RIU_LAP_001/conv_20260306_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 615198,
+      "md5": "477a2efb8dab3fcfc07fcd6c8e6e3a65"
+    },
+    {
+      "relative_path": "2026/20260306_Gil_4_PSC_RIU_LAP_002/20260306_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 38779688,
+      "md5": "11b726ac517e1cde2b621f777501f080"
+    },
+    {
+      "relative_path": "2026/20260306_Gil_4_PSC_RIU_LAP_002/conv_20260306_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 425533,
+      "md5": "6233deb14d85be8ff31c7931bceb79cf"
+    },
+    {
+      "relative_path": "2026/20260306_Gil_4_PSC_RIU_LAP_003/20260306_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 88433032,
+      "md5": "3075921035b6978ee6217548bd2e7894"
+    },
+    {
+      "relative_path": "2026/20260306_Gil_4_PSC_RIU_LAP_003/conv_20260306_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 942354,
+      "md5": "a38dabd7c98a5ab21afc237c9f020fca"
+    },
+    {
+      "relative_path": "2026/20260306_Gil_4_PSC_RIU_LAP_004/20260306_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 83253416,
+      "md5": "de767910146a6f97c7eaf1092a2802d7"
+    },
+    {
+      "relative_path": "2026/20260306_Gil_4_PSC_RIU_LAP_004/conv_20260306_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 804762,
+      "md5": "8db49de7e0975f2970d26fb90b018f9c"
+    },
+    {
+      "relative_path": "2026/20260306_Gil_4_PSC_RIU_LAP_005/20260306_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 54682016,
+      "md5": "f02498b996cd843a4f777da7276da1ab"
+    },
+    {
+      "relative_path": "2026/20260306_Gil_4_PSC_RIU_LAP_005/conv_20260306_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 930693,
+      "md5": "91a99edd8cdf691712d5606eab945d48"
+    },
+    {
+      "relative_path": "2026/20260306_Gil_4_PSC_RIU_LAP_006/20260306_Gil_4_PSC_RIU_LAP_006.nev",
+      "size_bytes": 62424296,
+      "md5": "f0de6be5fd169ae97c1be046ac53d012"
+    },
+    {
+      "relative_path": "2026/20260306_Gil_4_PSC_RIU_LAP_006/conv_20260306_Gil_4_PSC_RIU_LAP_006.mat",
+      "size_bytes": 1140829,
+      "md5": "a5006a4a4b381d5ed9beece84545c335"
+    },
+    {
+      "relative_path": "2026/20260309_Gil_4_PSC_RIU_LAP_001/20260309_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 75851632,
+      "md5": "73ccacaa542acbfb3815b97c953b1863"
+    },
+    {
+      "relative_path": "2026/20260309_Gil_4_PSC_RIU_LAP_001/conv_20260309_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 947082,
+      "md5": "e6b3f310fcd86fa23cb380fc0d8e74f8"
+    },
+    {
+      "relative_path": "2026/20260309_Gil_4_PSC_RIU_LAP_002/20260309_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 18651320,
+      "md5": "063be29cf630ce39facc006bb68099b1"
+    },
+    {
+      "relative_path": "2026/20260309_Gil_4_PSC_RIU_LAP_002/conv_20260309_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 204776,
+      "md5": "7852a9c0c57ae2f97e174f6ac4d1608b"
+    },
+    {
+      "relative_path": "2026/20260309_Gil_4_PSC_RIU_LAP_003/20260309_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 112010560,
+      "md5": "a8ec50fa6be2cbfe95d797e532924988"
+    },
+    {
+      "relative_path": "2026/20260309_Gil_4_PSC_RIU_LAP_003/conv_20260309_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 759534,
+      "md5": "89db62a6ea3a7005ccaa8476f93b9ce8"
+    },
+    {
+      "relative_path": "2026/20260310_Gil_4_PSC_RIU_LAP_001/20260310_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 12277784,
+      "md5": "d03fa643b57267f188a7fb88f2a990d4"
+    },
+    {
+      "relative_path": "2026/20260310_Gil_4_PSC_RIU_LAP_001/conv_20260310_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 266753,
+      "md5": "a3f3a0ca485813638377faace103a520"
+    },
+    {
+      "relative_path": "2026/20260310_Gil_4_PSC_RIU_LAP_002/20260310_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 10093264,
+      "md5": "93113c4d05d29eec8d57886d87d27636"
+    },
+    {
+      "relative_path": "2026/20260310_Gil_4_PSC_RIU_LAP_002/conv_20260310_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 173617,
+      "md5": "4c7caf081a3a7ebc798e079e771534a7"
+    },
+    {
+      "relative_path": "2026/20260310_Gil_4_PSC_RIU_LAP_003/20260310_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 68032080,
+      "md5": "d94e2d7639beaa472d02f8af3a601500"
+    },
+    {
+      "relative_path": "2026/20260310_Gil_4_PSC_RIU_LAP_003/conv_20260310_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 994058,
+      "md5": "969015607731729ad988bb09fe680b59"
+    },
+    {
+      "relative_path": "2026/20260310_Gil_4_PSC_RIU_LAP_004/20260310_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 76235600,
+      "md5": "61ba15570f20b1283495b2ea8923f33e"
+    },
+    {
+      "relative_path": "2026/20260310_Gil_4_PSC_RIU_LAP_004/conv_20260310_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 1129530,
+      "md5": "06204aa739fcb27c6c03cc4b6bae1475"
+    },
+    {
+      "relative_path": "2026/20260310_Gil_4_PSC_RIU_LAP_005/20260310_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 50198888,
+      "md5": "7049adb054f8051d393e43c964f9c7da"
+    },
+    {
+      "relative_path": "2026/20260310_Gil_4_PSC_RIU_LAP_005/conv_20260310_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 906172,
+      "md5": "8f5fa9ac18f44433a1aac755e477fe87"
+    },
+    {
+      "relative_path": "2026/20260310_Gil_4_PSC_RIU_LAP_006/20260310_Gil_4_PSC_RIU_LAP_006.nev",
+      "size_bytes": 55943432,
+      "md5": "518157f5d06f8e6d07ca67cf1399c1c6"
+    },
+    {
+      "relative_path": "2026/20260310_Gil_4_PSC_RIU_LAP_006/conv_20260310_Gil_4_PSC_RIU_LAP_006.mat",
+      "size_bytes": 568315,
+      "md5": "68475bfc98f23c7365dee7be77a69901"
+    },
+    {
+      "relative_path": "2026/20260311_Gil_4_PSC_RIU_LAP_001/20260311_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 71432568,
+      "md5": "885cb102b4f459ca0256e7aa95f0ab24"
+    },
+    {
+      "relative_path": "2026/20260311_Gil_4_PSC_RIU_LAP_001/conv_20260311_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 1130124,
+      "md5": "3ed6e2b72a03a18f85984097887d02e5"
+    },
+    {
+      "relative_path": "2026/20260311_Gil_4_PSC_RIU_LAP_002/20260311_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 382897176,
+      "md5": "4dc655ef81897806a676cdffcbaf1bda"
+    },
+    {
+      "relative_path": "2026/20260311_Gil_4_PSC_RIU_LAP_002/conv_20260311_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 750008,
+      "md5": "5b13dd167a56b89f5a7f2d2ce538db30"
+    },
+    {
+      "relative_path": "2026/20260311_Gil_4_PSC_RIU_LAP_003/20260311_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 105827656,
+      "md5": "490c2d61bbc2c42d56b741b42a535cbc"
+    },
+    {
+      "relative_path": "2026/20260311_Gil_4_PSC_RIU_LAP_003/conv_20260311_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 2093161,
+      "md5": "e653d0a569e745ffabfbf45aa404630f"
+    },
+    {
+      "relative_path": "2026/20260311_Gil_4_PSC_RIU_LAP_004/20260311_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 58876336,
+      "md5": "fecbf95734070435c37a27df7f959075"
+    },
+    {
+      "relative_path": "2026/20260311_Gil_4_PSC_RIU_LAP_004/conv_20260311_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 820076,
+      "md5": "c8fc4ce2403a73c85154ecebc2584858"
+    },
+    {
+      "relative_path": "2026/20260311_Gil_4_PSC_RIU_LAP_005/20260311_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 13124552,
+      "md5": "7926ba4cc7ff331c04751b63b51ca00a"
+    },
+    {
+      "relative_path": "2026/20260311_Gil_4_PSC_RIU_LAP_005/conv_20260311_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 96163,
+      "md5": "a15a0e1c4ca023a46f336879d0912a8b"
+    },
+    {
+      "relative_path": "2026/20260311_Gil_4_PSC_RIU_LAP_006/20260311_Gil_4_PSC_RIU_LAP_006.nev",
+      "size_bytes": 14464696,
+      "md5": "11eef721257b1b002d64689486e920a1"
+    },
+    {
+      "relative_path": "2026/20260311_Gil_4_PSC_RIU_LAP_006/conv_20260311_Gil_4_PSC_RIU_LAP_006.mat",
+      "size_bytes": 98128,
+      "md5": "f94236e5252f55db54544e84af16da37"
+    },
+    {
+      "relative_path": "2026/20260312_Gil_4_PSC_RIU_LAP_001/20260312_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 166763648,
+      "md5": "254da1d396dedbafae8e56fa9f970506"
+    },
+    {
+      "relative_path": "2026/20260312_Gil_4_PSC_RIU_LAP_001/conv_20260312_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 2598385,
+      "md5": "f486bf056808586a9674f8c7ab9004e8"
+    },
+    {
+      "relative_path": "2026/20260312_Gil_4_PSC_RIU_LAP_002/20260312_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 97161856,
+      "md5": "799a08746d8bca5d88cfaa6b21ccb87f"
+    },
+    {
+      "relative_path": "2026/20260312_Gil_4_PSC_RIU_LAP_002/conv_20260312_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 1432283,
+      "md5": "42b40e320e71f5d05f364c7283877846"
+    },
+    {
+      "relative_path": "2026/20260312_Gil_4_PSC_RIU_LAP_003/20260312_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 135342752,
+      "md5": "ed9645dec0dde5a299e93014a8771e7f"
+    },
+    {
+      "relative_path": "2026/20260312_Gil_4_PSC_RIU_LAP_003/conv_20260312_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 2325664,
+      "md5": "7fa52040a9f8fead3c4e93a1b4075953"
+    },
+    {
+      "relative_path": "2026/20260312_Gil_4_PSC_RIU_LAP_004/20260312_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 41196336,
+      "md5": "75c4d4b1c9b67d24c016de83e62b2b41"
+    },
+    {
+      "relative_path": "2026/20260312_Gil_4_PSC_RIU_LAP_004/conv_20260312_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 382057,
+      "md5": "9378be7e5cb50bd12c9cb6376fac5fac"
+    },
+    {
+      "relative_path": "2026/20260312_Gil_4_PSC_RIU_LAP_005/20260312_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 19788872,
+      "md5": "5c558de05d4bf3437fed4c7815470e94"
+    },
+    {
+      "relative_path": "2026/20260312_Gil_4_PSC_RIU_LAP_005/conv_20260312_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 203631,
+      "md5": "511f6fd1c11f806b6bbb8c9fa96cb78a"
+    },
+    {
+      "relative_path": "2026/20260312_Gil_4_PSC_RIU_LAP_006/20260312_Gil_4_PSC_RIU_LAP_006.nev",
+      "size_bytes": 18815432,
+      "md5": "6aae302b76ff3977d495b3ce975898ec"
+    },
+    {
+      "relative_path": "2026/20260312_Gil_4_PSC_RIU_LAP_006/conv_20260312_Gil_4_PSC_RIU_LAP_006.mat",
+      "size_bytes": 304896,
+      "md5": "2fd09c29c1c60f73ce0b3ee8739a41af"
+    },
+    {
+      "relative_path": "2026/20260313_Gil_4_PSC_RIU_LAP_001/20260313_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 33976968,
+      "md5": "b88736df70e14f82bcfd2b05b2e5a864"
+    },
+    {
+      "relative_path": "2026/20260313_Gil_4_PSC_RIU_LAP_001/conv_20260313_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 403516,
+      "md5": "9a914b1fea3d8772eca50020f6afe6f8"
+    },
+    {
+      "relative_path": "2026/20260313_Gil_4_PSC_RIU_LAP_002/20260313_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 41143400,
+      "md5": "965b4e57dc703dfc9e9ec77aeb4871ce"
+    },
+    {
+      "relative_path": "2026/20260313_Gil_4_PSC_RIU_LAP_002/conv_20260313_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 583234,
+      "md5": "f5009888c34be4a90c69eac983b64e19"
+    },
+    {
+      "relative_path": "2026/20260313_Gil_4_PSC_RIU_LAP_003/20260313_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 51471432,
+      "md5": "3808f200125c7344fcddc6c899e18f66"
+    },
+    {
+      "relative_path": "2026/20260313_Gil_4_PSC_RIU_LAP_003/conv_20260313_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 576892,
+      "md5": "ea410be56914d7f6a7cab3fd401867fd"
+    },
+    {
+      "relative_path": "2026/20260318_Gil_4_PSC_RIU_LAP_001/20260318_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 232412816,
+      "md5": "ed43023b191abaa06c90c2091a7ee94a"
+    },
+    {
+      "relative_path": "2026/20260318_Gil_4_PSC_RIU_LAP_001/conv_20260318_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 91939,
+      "md5": "d278b0019e45cd6db7d9fb0bff24a341"
+    },
+    {
+      "relative_path": "2026/20260318_Gil_4_PSC_RIU_LAP_002/20260318_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 158269240,
+      "md5": "678d682e6aa96fd9de33030f07a209e3"
+    },
+    {
+      "relative_path": "2026/20260318_Gil_4_PSC_RIU_LAP_002/conv_20260318_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 666967,
+      "md5": "f1a377a1d1132f59c6f561346f303dc0"
+    },
+    {
+      "relative_path": "2026/20260318_Gil_4_PSC_RIU_LAP_003/20260318_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 264479240,
+      "md5": "06a9b6346ed6d263010d4d59d9783721"
+    },
+    {
+      "relative_path": "2026/20260318_Gil_4_PSC_RIU_LAP_003/conv_20260318_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 716774,
+      "md5": "1ae3e6522f7631910e5e35bdc5b35f16"
+    },
+    {
+      "relative_path": "2026/20260318_Gil_4_PSC_RIU_LAP_004/20260318_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 316623384,
+      "md5": "61236ad5a2c6251f61f0e40eb249cf6e"
+    },
+    {
+      "relative_path": "2026/20260318_Gil_4_PSC_RIU_LAP_004/conv_20260318_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 3989501,
+      "md5": "1925caaf69348bfa3ed9ab62f3d959c6"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_001/20260319_GIl_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 112468680,
+      "md5": "c4cc31696960a0521085ba6520f6cefb"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_001/conv_20260319_GIl_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 232574,
+      "md5": "22ca1a7fcb6c232183d488050a19f724"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_002/20260319_GIl_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 55693208,
+      "md5": "daf030a44d24b9c42ba95fc248384c11"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_002/conv_20260319_GIl_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 202386,
+      "md5": "8bd9b64bb777c1a8e568f468017d270e"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_003/20260319_GIl_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 95799040,
+      "md5": "4e44d3a3ebfe96e6cbef04e423d5e6dd"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_003/conv_20260319_GIl_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 1840042,
+      "md5": "39d8fbb43fd2118140a9eadf11604a1a"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_004/20260319_GIl_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 97421856,
+      "md5": "67c239b56aa215522c78c9711b4a1ae7"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_004/conv_20260319_GIl_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 1664508,
+      "md5": "3ffb15ddf22497eaa209fd75b45202ee"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_005/20260319_GIl_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 45154992,
+      "md5": "49963ae7558c64da1bf90aec79a63b11"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_005/conv_20260319_GIl_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 749741,
+      "md5": "102f805dc374e0361de0e3d43927e211"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_006/20260319_GIl_4_PSC_RIU_LAP_006.nev",
+      "size_bytes": 61437856,
+      "md5": "f3028958c816641720515d0fa55679a2"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_006/conv_20260319_GIl_4_PSC_RIU_LAP_006.mat",
+      "size_bytes": 897001,
+      "md5": "230ef0078ad926100d7594faf2c9589f"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_007/20260319_GIl_4_PSC_RIU_LAP_007.nev",
+      "size_bytes": 27306408,
+      "md5": "3cc34e13af2296738aefedac77260741"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_007/conv_20260319_GIl_4_PSC_RIU_LAP_007.mat",
+      "size_bytes": 358287,
+      "md5": "6592c4c602b4ededcc74bb9e4f3b8a9b"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_008/20260319_GIl_4_PSC_RIU_LAP_008.nev",
+      "size_bytes": 47100000,
+      "md5": "bd72f7974a7553c72fe008ca9fff28d0"
+    },
+    {
+      "relative_path": "2026/20260319_GIl_4_PSC_RIU_LAP_008/conv_20260319_GIl_4_PSC_RIU_LAP_008.mat",
+      "size_bytes": 797419,
+      "md5": "6f2a6f2463c865e0a0f709b95be20adc"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_001/20260320_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 32089368,
+      "md5": "e3e0408b1e58811c2abacde4736177b0"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_001/conv_20260320_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 183542,
+      "md5": "6b7c27451321559b6c0c7129c4e9c046"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_002/20260320_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 17213104,
+      "md5": "29715b8146ec9d42d37a00a9a1dd6809"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_002/conv_20260320_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 154583,
+      "md5": "575e3e25b85f5d50bfb817998063dc87"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_003/20260320_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 150325720,
+      "md5": "720163a8ce81ce57f31d2a4b0fd4dc27"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_003/conv_20260320_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 511248,
+      "md5": "a789b166e33b77c6e07b57c6f5aa3d7f"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_004/20260320_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 110154992,
+      "md5": "4e38f66212cd29643e24ca5eab58d199"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_004/conv_20260320_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 740854,
+      "md5": "7c1527c39c50ce4c2db0f132e311d8fa"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_005/20260320_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 74013224,
+      "md5": "ac25c0f8ff9a91da1768f8c9eedb79c5"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_005/conv_20260320_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 538309,
+      "md5": "0e04ce98f41fca9a060bcf667271a65f"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_006/20260320_Gil_4_PSC_RIU_LAP_006.nev",
+      "size_bytes": 111077368,
+      "md5": "820b542676d8703a369bc4fca75671d5"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_006/conv_20260320_Gil_4_PSC_RIU_LAP_006.mat",
+      "size_bytes": 1521093,
+      "md5": "59627a9df2082efafb1256bf03cc95b6"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_007/20260320_Gil_4_PSC_RIU_LAP_007.nev",
+      "size_bytes": 128736984,
+      "md5": "6fbf10744061f66c438136443769b0c2"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_007/conv_20260320_Gil_4_PSC_RIU_LAP_007.mat",
+      "size_bytes": 2095743,
+      "md5": "16186ca0e10dbef9182d03e8b0fd1dda"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_008/20260320_Gil_4_PSC_RIU_LAP_008.nev",
+      "size_bytes": 65356264,
+      "md5": "c082163276bee9fd60864ce0ab7568d1"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_008/conv_20260320_Gil_4_PSC_RIU_LAP_008.mat",
+      "size_bytes": 874321,
+      "md5": "1dac6e24555e92b310a616999de8cb0b"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_009/20260320_Gil_4_PSC_RIU_LAP_009.nev",
+      "size_bytes": 32691632,
+      "md5": "2dda3352e9924661732fe3c4815b76c0"
+    },
+    {
+      "relative_path": "2026/20260320_Gil_4_PSC_RIU_LAP_009/conv_20260320_Gil_4_PSC_RIU_LAP_009.mat",
+      "size_bytes": 192499,
+      "md5": "2fbb40d4af4a0a858128755c10333d1f"
+    },
+    {
+      "relative_path": "2026/20260323_Gil_4_PSC_RIU_LAP_001/20260323_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 47340240,
+      "md5": "5bb04d6e57b99510eb790a57d99ec4f9"
+    },
+    {
+      "relative_path": "2026/20260323_Gil_4_PSC_RIU_LAP_001/conv_20260323_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 319802,
+      "md5": "09bfd6813208979623a6f24a137c06ed"
+    },
+    {
+      "relative_path": "2026/20260323_Gil_4_PSC_RIU_LAP_002/20260323_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 16789928,
+      "md5": "fe3dab13aaa3d5c6dace03d2fe87ea5a"
+    },
+    {
+      "relative_path": "2026/20260323_Gil_4_PSC_RIU_LAP_002/conv_20260323_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 113413,
+      "md5": "88b5198b5700198530070cfd4a7c80fc"
+    },
+    {
+      "relative_path": "2026/20260323_Gil_4_PSC_RIU_LAP_003/20260323_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 74704824,
+      "md5": "3500b42f10a4315dc8b5abaa7ea4dd4e"
+    },
+    {
+      "relative_path": "2026/20260323_Gil_4_PSC_RIU_LAP_003/conv_20260323_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 786501,
+      "md5": "99a54a6182b50fb75adbc4d92b215891"
+    },
+    {
+      "relative_path": "2026/20260323_Gil_4_PSC_RIU_LAP_004/20260323_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 11778688,
+      "md5": "df40541c4f607ad49ffc80be88d105d5"
+    },
+    {
+      "relative_path": "2026/20260323_Gil_4_PSC_RIU_LAP_004/conv_20260323_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 231698,
+      "md5": "b4352a2afe7fe9c37ac28560412cceb4"
+    },
+    {
+      "relative_path": "2026/20260323_Gil_4_PSC_RIU_LAP_005/20260323_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 93311152,
+      "md5": "789227983a26ba9454e02492056fadc3"
+    },
+    {
+      "relative_path": "2026/20260323_Gil_4_PSC_RIU_LAP_005/conv_20260323_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 1506398,
+      "md5": "d105e082356d33abc894188bdc264362"
+    },
+    {
+      "relative_path": "2026/20260323_Gil_4_PSC_RIU_LAP_006/20260323_Gil_4_PSC_RIU_LAP_006.nev",
+      "size_bytes": 21860344,
+      "md5": "d86f51f240fff464aba79eae4de2bb21"
+    },
+    {
+      "relative_path": "2026/20260323_Gil_4_PSC_RIU_LAP_006/conv_20260323_Gil_4_PSC_RIU_LAP_006.mat",
+      "size_bytes": 240506,
+      "md5": "cea6624769e069c0c276b29f35334e24"
+    },
+    {
+      "relative_path": "2026/20260324_Gil_4_PSC_RIU_LAP_001/20260324_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 40957136,
+      "md5": "0458834c83a521c37a6a7dc6de179b92"
+    },
+    {
+      "relative_path": "2026/20260324_Gil_4_PSC_RIU_LAP_001/conv_20260324_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 266730,
+      "md5": "dfd319ea0fe34fc9bc550a5bec5f50d0"
+    },
+    {
+      "relative_path": "2026/20260324_Gil_4_PSC_RIU_LAP_002/20260324_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 29335968,
+      "md5": "dfbc625ad6d97d95b29e7d166625232d"
+    },
+    {
+      "relative_path": "2026/20260324_Gil_4_PSC_RIU_LAP_002/conv_20260324_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 315939,
+      "md5": "a14a5bc1548319f6fe020d6db701460b"
+    },
+    {
+      "relative_path": "2026/20260324_Gil_4_PSC_RIU_LAP_003/20260324_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 73766536,
+      "md5": "4616ad1d5214c7b2650d10ebb6807881"
+    },
+    {
+      "relative_path": "2026/20260324_Gil_4_PSC_RIU_LAP_003/conv_20260324_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 1294425,
+      "md5": "2c0aeb3daa9fbcc205a8828bbc59f0ab"
+    },
+    {
+      "relative_path": "2026/20260324_Gil_4_PSC_RIU_LAP_004/20260324_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 107185480,
+      "md5": "3aa26e5fd56f6e490e45fd6e1fa192d3"
+    },
+    {
+      "relative_path": "2026/20260324_Gil_4_PSC_RIU_LAP_004/conv_20260324_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 1123807,
+      "md5": "0fe53f4d915c8c807d227cead349408e"
+    },
+    {
+      "relative_path": "2026/20260324_Gil_4_PSC_RIU_LAP_005/20260324_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 40393976,
+      "md5": "fe3ac54922d5c32a5b329d92b5f08ea9"
+    },
+    {
+      "relative_path": "2026/20260324_Gil_4_PSC_RIU_LAP_005/conv_20260324_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 304570,
+      "md5": "bcc4082aa3797cccb15fd7ca32b09cc7"
+    },
+    {
+      "relative_path": "2026/20260324_Gil_4_PSC_RIU_LAP_006/20260324_Gil_4_PSC_RIU_LAP_006.nev",
+      "size_bytes": 146068688,
+      "md5": "62f9b2b9fa29241ab34bca000a9d1fc0"
+    },
+    {
+      "relative_path": "2026/20260324_Gil_4_PSC_RIU_LAP_006/conv_20260324_Gil_4_PSC_RIU_LAP_006.mat",
+      "size_bytes": 2308449,
+      "md5": "a82cd51bff1050f296480b68cca8ba64"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_001/20260325_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 319258016,
+      "md5": "a51e1ae692094cb5b9b3c8d94c1f101d"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_001/conv_20260325_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 104313,
+      "md5": "66906cfce0c68d6f22e99862b06b024b"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_002/20260325_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 51646984,
+      "md5": "651c1678c799d93497323625bf3b8fca"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_002/conv_20260325_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 592701,
+      "md5": "295973c186cc0b6f54f8f7c3d014270a"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_003/20260325_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 50871248,
+      "md5": "6e26b41c1525b480404f202fa417a9d2"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_003/conv_20260325_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 718980,
+      "md5": "33586db82798330c4881ecdfdac14d19"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_004/20260325_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 77796328,
+      "md5": "c0b12cf8c5c6f7f7730f4bfcc70823e5"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_004/conv_20260325_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 704209,
+      "md5": "0886d986a741aab59238c48bc8372f10"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_005/20260325_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 56971056,
+      "md5": "3b8e849cd63eef37d6f8680dc50f77e5"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_005/conv_20260325_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 85937,
+      "md5": "e85ae84f88a752a51b700a6875e27628"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_007/20260325_Gil_4_PSC_RIU_LAP_007.nev",
+      "size_bytes": 53765568,
+      "md5": "ae1d84926078ae2b467297982aa05950"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_007/conv_20260325_Gil_4_PSC_RIU_LAP_007.mat",
+      "size_bytes": 141753,
+      "md5": "3be12136035e3ff333d84eb2ceb4c613"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_008/20260325_Gil_4_PSC_RIU_LAP_008.nev",
+      "size_bytes": 57272968,
+      "md5": "6ad9ae9dc614b3e96d2749e6daad34b3"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_008/conv_20260325_Gil_4_PSC_RIU_LAP_008.mat",
+      "size_bytes": 277551,
+      "md5": "041c1be6a73c443b9a5739acc6bd0871"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_009/20260325_Gil_4_PSC_RIU_LAP_009.nev",
+      "size_bytes": 27989376,
+      "md5": "b6e0de92be4512627d28e7ace81e19bf"
+    },
+    {
+      "relative_path": "2026/20260325_Gil_4_PSC_RIU_LAP_009/conv_20260325_Gil_4_PSC_RIU_LAP_009.mat",
+      "size_bytes": 124825,
+      "md5": "64c27caa91a3a56e9f5c680b666c98df"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_001/20260326_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 45462936,
+      "md5": "31252570878241556b35f6f572a97504"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_001/conv_20260326_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 215437,
+      "md5": "35517686df1cfbc5e2fb6d84b6df073c"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_002/20260326_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 11925952,
+      "md5": "ac4b6ce5159dd92389486b737eed3bbc"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_002/conv_20260326_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 73081,
+      "md5": "c4ed22e75e957c05b56ec13cfd0d982d"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_003/20260326_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 43439200,
+      "md5": "0ba90a586f63f5501a9353880a498795"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_003/conv_20260326_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 813612,
+      "md5": "b86b223a06cce8ec8d192fb8edff6ad7"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_004/20260326_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 38787072,
+      "md5": "f48cc0e923e1782afc395e6a49918fc0"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_004/conv_20260326_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 716727,
+      "md5": "c0ed02bb61210c867d11355b842c83c7"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_005/20260326_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 24165712,
+      "md5": "128c98495b9b982cf75b8d63b627ec84"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_005/conv_20260326_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 411150,
+      "md5": "6ae95cb92d6349663d912a6b812e8bb1"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_006/20260326_Gil_4_PSC_RIU_LAP_006.nev",
+      "size_bytes": 49801504,
+      "md5": "19e761c6238c42685f34ba3c2075f8d7"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_006/conv_20260326_Gil_4_PSC_RIU_LAP_006.mat",
+      "size_bytes": 878150,
+      "md5": "51a8bca60d5d25d735757d1737155ad9"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_007/20260326_Gil_4_PSC_RIU_LAP_007.nev",
+      "size_bytes": 28522376,
+      "md5": "37fa511d36ef742e07ed5f73d40a785e"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_007/conv_20260326_Gil_4_PSC_RIU_LAP_007.mat",
+      "size_bytes": 602579,
+      "md5": "7c9fc01d8804d796c5ff48a38d75e15d"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_008/20260326_Gil_4_PSC_RIU_LAP_008.nev",
+      "size_bytes": 41542032,
+      "md5": "7aebc976dd1c518d6e87a3f1b529a1bc"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_008/conv_20260326_Gil_4_PSC_RIU_LAP_008.mat",
+      "size_bytes": 498184,
+      "md5": "4949a2ba3a3575e16c1575c0a802ce98"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_009/20260326_Gil_4_PSC_RIU_LAP_009.nev",
+      "size_bytes": 20955960,
+      "md5": "53c1642f6938bb7896b154535402422a"
+    },
+    {
+      "relative_path": "2026/20260326_Gil_4_PSC_RIU_LAP_009/conv_20260326_Gil_4_PSC_RIU_LAP_009.mat",
+      "size_bytes": 179105,
+      "md5": "7256ad5ab5aec6a4b424afe3e466376b"
+    },
+    {
+      "relative_path": "2026/20260327_Gil_4_PSC_RIU_LAP_001/20260327_Gil_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 37621336,
+      "md5": "e9117cc2e5763d3574a091749c37a3d7"
+    },
+    {
+      "relative_path": "2026/20260327_Gil_4_PSC_RIU_LAP_001/conv_20260327_Gil_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 55494,
+      "md5": "1c95a37e251b1350be02f0f86e22a4eb"
+    },
+    {
+      "relative_path": "2026/20260327_Gil_4_PSC_RIU_LAP_002/20260327_Gil_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 37708800,
+      "md5": "2374f60c4413c551c6d7630860803c2a"
+    },
+    {
+      "relative_path": "2026/20260327_Gil_4_PSC_RIU_LAP_002/conv_20260327_Gil_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 153931,
+      "md5": "9844075d548cfeb6dae9e7ed298d29c0"
+    },
+    {
+      "relative_path": "2026/20260327_Gil_4_PSC_RIU_LAP_003/20260327_Gil_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 26510912,
+      "md5": "cafae62b873cf45020dba7b621071fd1"
+    },
+    {
+      "relative_path": "2026/20260327_Gil_4_PSC_RIU_LAP_003/conv_20260327_Gil_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 91272,
+      "md5": "b937db830617e4122fad0ed94d879578"
+    },
+    {
+      "relative_path": "2026/20260327_Gil_4_PSC_RIU_LAP_004/20260327_Gil_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 55828824,
+      "md5": "dbe430a69f653b04377233a866a0edf7"
+    },
+    {
+      "relative_path": "2026/20260327_Gil_4_PSC_RIU_LAP_004/conv_20260327_Gil_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 141124,
+      "md5": "616e8ea01fba28229023ffd44619aa47"
+    },
+    {
+      "relative_path": "2026/20260327_Gil_4_PSC_RIU_LAP_005/20260327_Gil_4_PSC_RIU_LAP_005.nev",
+      "size_bytes": 55491448,
+      "md5": "03d7b37e9a29a131ae606568dabad52a"
+    },
+    {
+      "relative_path": "2026/20260327_Gil_4_PSC_RIU_LAP_005/conv_20260327_Gil_4_PSC_RIU_LAP_005.mat",
+      "size_bytes": 77901,
+      "md5": "c66021b68a31d8aaf6a55645cb9b25f9"
+    },
+    {
+      "relative_path": "2026/20261603_GIL_4_PSC_RIU_LAP_001/20261603_GIL_4_PSC_RIU_LAP_001.nev",
+      "size_bytes": 229618440,
+      "md5": "2abe6f479ab808c7de975a2a931e566c"
+    },
+    {
+      "relative_path": "2026/20261603_GIL_4_PSC_RIU_LAP_001/conv_20261603_GIL_4_PSC_RIU_LAP_001.mat",
+      "size_bytes": 4161757,
+      "md5": "4b797a4f5b5bf59ac6f67099cc7dc5c1"
+    },
+    {
+      "relative_path": "2026/20261603_GIL_4_PSC_RIU_LAP_002/20261603_GIL_4_PSC_RIU_LAP_002.nev",
+      "size_bytes": 209903160,
+      "md5": "2e829a6ce4005a65ce0da8d0ec88d816"
+    },
+    {
+      "relative_path": "2026/20261603_GIL_4_PSC_RIU_LAP_002/conv_20261603_GIL_4_PSC_RIU_LAP_002.mat",
+      "size_bytes": 3467668,
+      "md5": "1b15c562bc1169070cc7f740c0678cbb"
+    },
+    {
+      "relative_path": "2026/20261603_GIL_4_PSC_RIU_LAP_003/20261603_GIL_4_PSC_RIU_LAP_003.nev",
+      "size_bytes": 121609656,
+      "md5": "0dbfdbee67aabac1d8dde842545ac0e4"
+    },
+    {
+      "relative_path": "2026/20261603_GIL_4_PSC_RIU_LAP_003/conv_20261603_GIL_4_PSC_RIU_LAP_003.mat",
+      "size_bytes": 2242949,
+      "md5": "09fd78d128c686ae3849ae9374e6cf9f"
+    },
+    {
+      "relative_path": "2026/20261603_GIL_4_PSC_RIU_LAP_004/20261603_GIL_4_PSC_RIU_LAP_004.nev",
+      "size_bytes": 40008032,
+      "md5": "2019f20d7a24b44ea27ab67ec5f1e81e"
+    },
+    {
+      "relative_path": "2026/20261603_GIL_4_PSC_RIU_LAP_004/conv_20261603_GIL_4_PSC_RIU_LAP_004.mat",
+      "size_bytes": 85045,
+      "md5": "0f245775a837894bb8ca2c75a299a7dc"
+    }
+  ],
+  "sesiones": [
+    {
+      "nombre_local": "01102024_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20241001_Gil_4_PSC_RIU_LAP_001",
+      "period": "P1",
+      "size_bytes": 17937639586,
+      "md5": null,
+      "md5_manifestado": "d523786a1dae04b98e63252071e0c1ae"
+    },
+    {
+      "nombre_local": "20260227_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260227_Gil_4_PSC_RIU_LAP_001",
+      "period": "P3",
+      "size_bytes": 9102148,
+      "md5": null,
+      "md5_manifestado": "88e28d49c3545d5f8ffa4c1c6b216d6f"
+    },
+    {
+      "nombre_local": "20260227_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260227_Gil_4_PSC_RIU_LAP_002",
+      "period": "P3",
+      "size_bytes": 21112155,
+      "md5": null,
+      "md5_manifestado": "4cf03cef9506a1ab1449ecbb3c22c473"
+    },
+    {
+      "nombre_local": "20260227_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260227_Gil_4_PSC_RIU_LAP_003",
+      "period": "P3",
+      "size_bytes": 30967861,
+      "md5": null,
+      "md5_manifestado": "15d96cdafb6a5da874ac41461af6c593"
+    },
+    {
+      "nombre_local": "20260227_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260227_Gil_4_PSC_RIU_LAP_004",
+      "period": "P3",
+      "size_bytes": 8498540,
+      "md5": null,
+      "md5_manifestado": "626c2caf5ffd0419f3f3201c8b00d135"
+    },
+    {
+      "nombre_local": "20260227_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260227_Gil_4_PSC_RIU_LAP_005",
+      "period": "P3",
+      "size_bytes": 6998284,
+      "md5": null,
+      "md5_manifestado": "cb28fa7390cf261177921d10ba66cf2c"
+    },
+    {
+      "nombre_local": "20260227_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260227_Gil_4_PSC_RIU_LAP_006",
+      "period": "P3",
+      "size_bytes": 44719896,
+      "md5": null,
+      "md5_manifestado": "ee16df9455118e76bc37e2c54ee74eb3"
+    },
+    {
+      "nombre_local": "20260303_Gil_1_PSC_LAP_003",
+      "nombre_central": "20260303_Gil_1_PSC_LAP_003",
+      "period": "P4",
+      "size_bytes": 48174759,
+      "md5": null,
+      "md5_manifestado": "14981daf26420ad57d71cc61c34e1a40"
+    },
+    {
+      "nombre_local": "20260303_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260303_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 549590168,
+      "md5": null,
+      "md5_manifestado": "90f244e73fa56b96a74e30a24eed9e21"
+    },
+    {
+      "nombre_local": "20260303_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260303_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 142536344,
+      "md5": null,
+      "md5_manifestado": "add2e12eed1f74e14ba9230d2b3de736"
+    },
+    {
+      "nombre_local": "20260304_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260304_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 33678155,
+      "md5": null,
+      "md5_manifestado": "e71643242f3d6a6ab436c66a2a4ab7f6"
+    },
+    {
+      "nombre_local": "20260304_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260304_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 10919617,
+      "md5": null,
+      "md5_manifestado": "edb1b40f77cf12ee5d4591d325667628"
+    },
+    {
+      "nombre_local": "20260304_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260304_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 17553408,
+      "md5": null,
+      "md5_manifestado": "e5723ec6e98b95c648f605787fd79b47"
+    },
+    {
+      "nombre_local": "20260304_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260304_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 30741727,
+      "md5": null,
+      "md5_manifestado": "ef902ff39f46f5b0f1af8d7b3b34de74"
+    },
+    {
+      "nombre_local": "20260304_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260304_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 98979659,
+      "md5": null,
+      "md5_manifestado": "fbb6a39717ef189644c6e8c32a273dd6"
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 31523194,
+      "md5": null,
+      "md5_manifestado": "62b1f5beede1a6398756ae36008c41c7"
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 6911582,
+      "md5": null,
+      "md5_manifestado": "132bc46c9d14c246bf1dc3fafcc0ebe9"
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 46726675,
+      "md5": null,
+      "md5_manifestado": "a1ca875e162030342677748ed978c94d"
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 123922117,
+      "md5": null,
+      "md5_manifestado": "57e65dedf1583ed5c628793ab0a08661"
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 114267608,
+      "md5": null,
+      "md5_manifestado": "90270818fb93375e1a8c6fc1184a851b"
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "size_bytes": 118849315,
+      "md5": null,
+      "md5_manifestado": "87646743b4b4b28cc8a62c0a18e47497"
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_007",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_007",
+      "period": "P4",
+      "size_bytes": 98275356,
+      "md5": null,
+      "md5_manifestado": "a5123f943fe4643918b53e71131a1ab9"
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_008",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_008",
+      "period": "P4",
+      "size_bytes": 113194237,
+      "md5": null,
+      "md5_manifestado": "3fe9be63b5e19f33fe4c57a716bd2bf3"
+    },
+    {
+      "nombre_local": "20260306_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260306_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 56266078,
+      "md5": null,
+      "md5_manifestado": "933f67413d4903bca34acffc77c60587"
+    },
+    {
+      "nombre_local": "20260306_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260306_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 39205221,
+      "md5": null,
+      "md5_manifestado": "7261b8559c926e46ee84f54f03a70682"
+    },
+    {
+      "nombre_local": "20260306_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260306_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 89375386,
+      "md5": null,
+      "md5_manifestado": "eedaa75de361f3a2ac8884ecb68e0094"
+    },
+    {
+      "nombre_local": "20260306_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260306_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 84058178,
+      "md5": null,
+      "md5_manifestado": "de5881467f1d914a76c1ea6145c67057"
+    },
+    {
+      "nombre_local": "20260306_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260306_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 55612709,
+      "md5": null,
+      "md5_manifestado": "25485664bb80159fc8a786e543a2ec4a"
+    },
+    {
+      "nombre_local": "20260306_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260306_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "size_bytes": 63565125,
+      "md5": null,
+      "md5_manifestado": "3726cf9f5c286c41c352b5b6928d39b8"
+    },
+    {
+      "nombre_local": "20260309_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260309_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 76798714,
+      "md5": null,
+      "md5_manifestado": "04c713006696d8864bbe066ff787bb22"
+    },
+    {
+      "nombre_local": "20260309_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260309_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 18856096,
+      "md5": null,
+      "md5_manifestado": "62640a4d7b8975ab988293f4379cc4cb"
+    },
+    {
+      "nombre_local": "20260309_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260309_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 112770094,
+      "md5": null,
+      "md5_manifestado": "af68d744d1618a2855f5d16b7219319c"
+    },
+    {
+      "nombre_local": "20260310_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260310_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 12544537,
+      "md5": null,
+      "md5_manifestado": "48d7c97023b69bbe341fa77984ec5783"
+    },
+    {
+      "nombre_local": "20260310_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260310_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 10266881,
+      "md5": null,
+      "md5_manifestado": "3ecf23ebb59d7d8cf3dd1019c749191b"
+    },
+    {
+      "nombre_local": "20260310_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260310_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 69026138,
+      "md5": null,
+      "md5_manifestado": "ac5ea7fc907ac8b031ddfb9b3b950134"
+    },
+    {
+      "nombre_local": "20260310_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260310_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 77365130,
+      "md5": null,
+      "md5_manifestado": "2057f8aa89df98fe04033a5616769305"
+    },
+    {
+      "nombre_local": "20260310_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260310_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 51105060,
+      "md5": null,
+      "md5_manifestado": "cbc7a9195575a391716c07f4430a690a"
+    },
+    {
+      "nombre_local": "20260310_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260310_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "size_bytes": 56511747,
+      "md5": null,
+      "md5_manifestado": "307a1a293fc564e02ab4ec32e346a1bd"
+    },
+    {
+      "nombre_local": "20260311_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260311_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 72562692,
+      "md5": null,
+      "md5_manifestado": "11104921490e44f0cd663818768b89ac"
+    },
+    {
+      "nombre_local": "20260311_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260311_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 383647184,
+      "md5": null,
+      "md5_manifestado": "e94c2bd9eb4200c3750f56eabb6510d1"
+    },
+    {
+      "nombre_local": "20260311_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260311_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 107920817,
+      "md5": null,
+      "md5_manifestado": "08a7c3211642a9bfe768e14692da9e8a"
+    },
+    {
+      "nombre_local": "20260311_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260311_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 59696412,
+      "md5": null,
+      "md5_manifestado": "a81bcc0749420017ed63ea63f7f627a4"
+    },
+    {
+      "nombre_local": "20260311_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260311_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 13220715,
+      "md5": null,
+      "md5_manifestado": "3e2b1d9c1fd589986ab47f7355a768f2"
+    },
+    {
+      "nombre_local": "20260311_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260311_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "size_bytes": 14562824,
+      "md5": null,
+      "md5_manifestado": "87f40d27d7177d9f20e6ee10be3eda43"
+    },
+    {
+      "nombre_local": "20260312_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260312_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 169362033,
+      "md5": null,
+      "md5_manifestado": "6e995f184dec639215e9eb9b3c1234e7"
+    },
+    {
+      "nombre_local": "20260312_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260312_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 98594139,
+      "md5": null,
+      "md5_manifestado": "31b8322b3b38b0bc799c3b3f8d02d6c5"
+    },
+    {
+      "nombre_local": "20260312_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260312_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 137668416,
+      "md5": null,
+      "md5_manifestado": "30d13d5f3b7cc670b4be09fb034a9fd4"
+    },
+    {
+      "nombre_local": "20260312_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260312_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 41578393,
+      "md5": null,
+      "md5_manifestado": "623d59465cc098e5154cf8615c74ef41"
+    },
+    {
+      "nombre_local": "20260312_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260312_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 19992503,
+      "md5": null,
+      "md5_manifestado": "413704ab1f6e88161ae297b45d3dad34"
+    },
+    {
+      "nombre_local": "20260312_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260312_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "size_bytes": 19120328,
+      "md5": null,
+      "md5_manifestado": "20a29f054e476d9fbebcd8c64f8a390c"
+    },
+    {
+      "nombre_local": "20260313_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260313_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 34380484,
+      "md5": null,
+      "md5_manifestado": "ef16935d0ec1a67e40abc098424f45ce"
+    },
+    {
+      "nombre_local": "20260313_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260313_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 41726634,
+      "md5": null,
+      "md5_manifestado": "acf61e60b8633c4adc197666bf001079"
+    },
+    {
+      "nombre_local": "20260313_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260313_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 52048324,
+      "md5": null,
+      "md5_manifestado": "445da7445beff50b2e4e33b948f18596"
+    },
+    {
+      "nombre_local": "20260318_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260318_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 232504755,
+      "md5": null,
+      "md5_manifestado": "9021487ad01246b4b7e0387f8277c21f"
+    },
+    {
+      "nombre_local": "20260318_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260318_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 158936207,
+      "md5": null,
+      "md5_manifestado": "956d82758d38207c0e1ff066b6bf024f"
+    },
+    {
+      "nombre_local": "20260318_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260318_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 265196014,
+      "md5": null,
+      "md5_manifestado": "ebb37573685bf43d9ee3c5164f9c4209"
+    },
+    {
+      "nombre_local": "20260318_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260318_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 320612885,
+      "md5": null,
+      "md5_manifestado": "6e41f45df04b06f1e53530411a4ddab3"
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 112701254,
+      "md5": null,
+      "md5_manifestado": "4230f12236b625fc996037c5a54ca73f"
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 55895594,
+      "md5": null,
+      "md5_manifestado": "7065c4c61617dc92c28ed051e0f88154"
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 97639082,
+      "md5": null,
+      "md5_manifestado": "0025f0c0d53f4219aa457215a8cc0a58"
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 99086364,
+      "md5": null,
+      "md5_manifestado": "f30dcfcca97fc5ec921c4ffa796dfd9e"
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 45904733,
+      "md5": null,
+      "md5_manifestado": "aee95f76939688f605a1e0450a60f342"
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "size_bytes": 62334857,
+      "md5": null,
+      "md5_manifestado": "da97c214fc2a8ef30deb63b1be2d3d68"
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_007",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_007",
+      "period": "P4",
+      "size_bytes": 27664695,
+      "md5": null,
+      "md5_manifestado": "2ba93ccca88e3e464253c66ac27e2786"
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_008",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_008",
+      "period": "P4",
+      "size_bytes": 47897419,
+      "md5": null,
+      "md5_manifestado": "5a86619c7b0ff778012863501a612a18"
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 32272910,
+      "md5": null,
+      "md5_manifestado": "fa9aa382587eb996e74c3ba19e8dd6f8"
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 17367687,
+      "md5": null,
+      "md5_manifestado": "64a5b44319367a441f791e57e2e9fef5"
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 150836968,
+      "md5": null,
+      "md5_manifestado": "cd468d0231cfed14e3fa4bf26fccd29e"
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 110895846,
+      "md5": null,
+      "md5_manifestado": "8f542f0cff6c63c9dc7008d7db07d568"
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 74551533,
+      "md5": null,
+      "md5_manifestado": "c4746caeee6b4adc0042dd9be5032c9f"
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "size_bytes": 112598461,
+      "md5": null,
+      "md5_manifestado": "a24e8a27109a7447330c3d25f5a77054"
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_007",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_007",
+      "period": "P4",
+      "size_bytes": 130832727,
+      "md5": null,
+      "md5_manifestado": "6524bddfe370e239990ad04fc804acff"
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_008",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_008",
+      "period": "P4",
+      "size_bytes": 66230585,
+      "md5": null,
+      "md5_manifestado": "7c7e4c695c34d90066072761d3553172"
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_009",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_009",
+      "period": "P4",
+      "size_bytes": 32884131,
+      "md5": null,
+      "md5_manifestado": "d8e7ac90d4219ab233cd57a23f3d3bcc"
+    },
+    {
+      "nombre_local": "20260323_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260323_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 47660042,
+      "md5": null,
+      "md5_manifestado": "0272dd41426f50eee4a406cdb6d94dec"
+    },
+    {
+      "nombre_local": "20260323_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260323_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 16903341,
+      "md5": null,
+      "md5_manifestado": "2200864567b9642116acbf07ae44923a"
+    },
+    {
+      "nombre_local": "20260323_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260323_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 75491325,
+      "md5": null,
+      "md5_manifestado": "28c07cc7933dc4f3042113ff5925b799"
+    },
+    {
+      "nombre_local": "20260323_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260323_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 12010386,
+      "md5": null,
+      "md5_manifestado": "0919256b2e7f2f48d92a1f89cc414c8e"
+    },
+    {
+      "nombre_local": "20260323_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260323_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 94817550,
+      "md5": null,
+      "md5_manifestado": "bc0667ad3188ca81c63e1701e032fa09"
+    },
+    {
+      "nombre_local": "20260323_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260323_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "size_bytes": 22100850,
+      "md5": null,
+      "md5_manifestado": "71a2af6a6ebb4cc76bbe523a757675e6"
+    },
+    {
+      "nombre_local": "20260324_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260324_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 41223866,
+      "md5": null,
+      "md5_manifestado": "fe38b3c7667bbd0dea3682e309d5a9c6"
+    },
+    {
+      "nombre_local": "20260324_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260324_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 29651907,
+      "md5": null,
+      "md5_manifestado": "ba55dfa897c4d2f4d97e597d307e9860"
+    },
+    {
+      "nombre_local": "20260324_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260324_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 75060961,
+      "md5": null,
+      "md5_manifestado": "a887b32c9c8fa2bfeed8ea78f7dd114a"
+    },
+    {
+      "nombre_local": "20260324_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260324_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 108309287,
+      "md5": null,
+      "md5_manifestado": "561ffe3dc8baa292d6703c912b3a1897"
+    },
+    {
+      "nombre_local": "20260324_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260324_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 40698546,
+      "md5": null,
+      "md5_manifestado": "3ffc6ca2f3171df041d91c1e22b831a0"
+    },
+    {
+      "nombre_local": "20260324_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260324_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "size_bytes": 148377137,
+      "md5": null,
+      "md5_manifestado": "0fa05fee5da72b1af6435806c34ec8d7"
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 319362329,
+      "md5": null,
+      "md5_manifestado": "861f35687365931a39363d55c80b6c30"
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 52239685,
+      "md5": null,
+      "md5_manifestado": "11d6b7bb335dfbce873af0e98e8d9601"
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 51590228,
+      "md5": null,
+      "md5_manifestado": "1b684bb3d3907d5ae98d80cae13f8bc3"
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 78500537,
+      "md5": null,
+      "md5_manifestado": "fa1dfcc1e8902ffc2ab79f06fc661dc1"
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 57056993,
+      "md5": null,
+      "md5_manifestado": "ab401e03fbccb51705cd761f6e1ce293"
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_007",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_007",
+      "period": "P4",
+      "size_bytes": 53907321,
+      "md5": null,
+      "md5_manifestado": "d73d74831a84b28472f4acf708334c6e"
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_008",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_008",
+      "period": "P4",
+      "size_bytes": 57550519,
+      "md5": null,
+      "md5_manifestado": "f0dabe7abdadcd0966dc2cf154249a2e"
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_009",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_009",
+      "period": "P4",
+      "size_bytes": 28114201,
+      "md5": null,
+      "md5_manifestado": "aee7c24edc3f8c5bddc9d944b7da7697"
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 45678373,
+      "md5": null,
+      "md5_manifestado": "b1fe3745e8ae60136bb8002c4395b4e4"
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 11999033,
+      "md5": null,
+      "md5_manifestado": "f4550139ed15144975b029f21baa9d3b"
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 44252812,
+      "md5": null,
+      "md5_manifestado": "4df7cb4a551e9e66e37055718e407dab"
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 39503799,
+      "md5": null,
+      "md5_manifestado": "0c386613e20705ced4f7d4ffab8a716c"
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 24576862,
+      "md5": null,
+      "md5_manifestado": "743c15196434f6110e3337a259b96f6f"
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "size_bytes": 50679654,
+      "md5": null,
+      "md5_manifestado": "c468ae70a9707be2d3d67fcf547c6ed1"
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_007",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_007",
+      "period": "P4",
+      "size_bytes": 29124955,
+      "md5": null,
+      "md5_manifestado": "d7666c0ce096aa5076a4bc0ed87a93d9"
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_008",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_008",
+      "period": "P4",
+      "size_bytes": 42040216,
+      "md5": null,
+      "md5_manifestado": "61f3356207e13e5f0c1ec370d88d2d51"
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_009",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_009",
+      "period": "P4",
+      "size_bytes": 21135065,
+      "md5": null,
+      "md5_manifestado": "72a10393d3c2d993304edc9a1fbfc01f"
+    },
+    {
+      "nombre_local": "20260327_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260327_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 37676830,
+      "md5": null,
+      "md5_manifestado": "3d917ac0918d602981700f7f7a8f8a08"
+    },
+    {
+      "nombre_local": "20260327_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260327_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 37862731,
+      "md5": null,
+      "md5_manifestado": "c904896ea1252211eef68e93b410f3ac"
+    },
+    {
+      "nombre_local": "20260327_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260327_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 26602184,
+      "md5": null,
+      "md5_manifestado": "efbc96bc3793879b396fb2776574a400"
+    },
+    {
+      "nombre_local": "20260327_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260327_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 55969948,
+      "md5": null,
+      "md5_manifestado": "950b3b472f8daa2173f0dc799f5f3e9b"
+    },
+    {
+      "nombre_local": "20260327_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260327_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "size_bytes": 55569349,
+      "md5": null,
+      "md5_manifestado": "ea3b70786577f6b4688900eb84c62504"
+    },
+    {
+      "nombre_local": "20261603_GIL_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260316_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "size_bytes": 233780197,
+      "md5": null,
+      "md5_manifestado": "5e317bf7cdb5f4d9e2575d9798d7285b"
+    },
+    {
+      "nombre_local": "20261603_GIL_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260316_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "size_bytes": 213370828,
+      "md5": null,
+      "md5_manifestado": "8e5b4c93c053a9e5ae853bd6105f6d03"
+    },
+    {
+      "nombre_local": "20261603_GIL_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260316_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "size_bytes": 123852605,
+      "md5": null,
+      "md5_manifestado": "578d50defb4d58b329f70d8eec08b7c9"
+    },
+    {
+      "nombre_local": "20261603_GIL_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260316_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "size_bytes": 40093077,
+      "md5": null,
+      "md5_manifestado": "6e5413d9c2e7786465cb1c249cf0844d"
+    }
+  ],
+  "ns6_2026_disponibles": false,
+  "observaciones": "Se leyó la cabecera de un NS6 de 2026 desde el volumen externo montado bajo datosGil/2026. No se calcularon MD5 nuevos de las fuentes NS6 de 2026; cinco sesiones pendientes no tienen .nev ni .ns6 en esa ubicación."
+}

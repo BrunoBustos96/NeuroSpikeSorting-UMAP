@@ -1,0 +1,71 @@
+{
+  "corte": "inmediatamente después del movimiento E, antes de generar B/C/D",
+  "total": {
+    "archivos": 102948,
+    "bytes": 94919737112
+  },
+  "etapas": [
+    {
+      "etapa": "00_originales",
+      "archivos": 228,
+      "bytes": 26583603311
+    },
+    {
+      "etapa": "02_resultados_primarios",
+      "archivos": 101737,
+      "bytes": 67264975114
+    },
+    {
+      "etapa": "03_datos_analiticos",
+      "archivos": 983,
+      "bytes": 1071158687
+    }
+  ],
+  "por_extension": {
+    "[sin extensión]": {
+      "archivos": 15,
+      "bytes": 262204
+    },
+    ".csv": {
+      "archivos": 59354,
+      "bytes": 52441665575
+    },
+    ".png": {
+      "archivos": 27810,
+      "bytes": 11877916537
+    },
+    ".html": {
+      "archivos": 1,
+      "bytes": 9901833
+    },
+    ".log": {
+      "archivos": 4,
+      "bytes": 41831
+    },
+    ".md": {
+      "archivos": 2,
+      "bytes": 5786
+    },
+    ".ns6": {
+      "archivos": 1,
+      "bytes": 17837670765
+    },
+    ".mat": {
+      "archivos": 112,
+      "bytes": 91326142
+    },
+    ".nev": {
+      "archivos": 112,
+      "bytes": 8654534712
+    },
+    ".npy": {
+      "archivos": 8100,
+      "bytes": 4005646476
+    },
+    ".txt": {
+      "archivos": 7437,
+      "bytes": 765251
+    }
+  },
+  "igual_por_extension_al_anterior": true
+}

@@ -1,0 +1,3 @@
+csv_origen,bytes_csv,parquet,bytes_parquet,filas,compresion,menor_o_igual_50MB,estado
+neural_sequence_unit_phase.csv,439235949,neural_sequence_unit_phase.parquet,18980893,2158320,zstd,True,generado desde el CSV filtrado; CSV original sin modificar
+neuron_trial_features.csv,277931263,neuron_trial_features.parquet,13714645,968455,zstd,True,generado desde el CSV filtrado; CSV original sin modificar

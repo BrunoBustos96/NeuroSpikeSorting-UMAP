@@ -1,0 +1,65 @@
+{
+  "corte": "antes del movimiento E, después de la auditoría base",
+  "total": {
+    "archivos": 102948,
+    "bytes": 94919737112
+  },
+  "raices": {
+    "data": {
+      "[sin extensión]": {
+        "archivos": 3,
+        "bytes": 71692
+      },
+      ".csv": {
+        "archivos": 1,
+        "bytes": 23885
+      },
+      ".ns6": {
+        "archivos": 1,
+        "bytes": 17837670765
+      },
+      ".mat": {
+        "archivos": 112,
+        "bytes": 91326142
+      },
+      ".nev": {
+        "archivos": 112,
+        "bytes": 8654534712
+      }
+    },
+    "data_processed": {
+      "[sin extensión]": {
+        "archivos": 12,
+        "bytes": 190512
+      },
+      ".csv": {
+        "archivos": 59353,
+        "bytes": 52441641690
+      },
+      ".png": {
+        "archivos": 27810,
+        "bytes": 11877916537
+      },
+      ".html": {
+        "archivos": 1,
+        "bytes": 9901833
+      },
+      ".log": {
+        "archivos": 4,
+        "bytes": 41831
+      },
+      ".md": {
+        "archivos": 2,
+        "bytes": 5786
+      },
+      ".npy": {
+        "archivos": 8100,
+        "bytes": 4005646476
+      },
+      ".txt": {
+        "archivos": 7437,
+        "bytes": 765251
+      }
+    }
+  }
+}

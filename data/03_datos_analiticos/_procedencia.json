@@ -1,0 +1,992 @@
+{
+  "etapa": "03_datos_analiticos",
+  "fecha": "2026-11-26",
+  "commit_codigo": "a6c475f7a02c8b501bf63d3ef4f0f47697370404",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "umap-learn": "0.5.12",
+    "hdbscan": "0.8.43",
+    "numba": "0.65.1",
+    "PyWavelets": "1.9.0",
+    "pyarrow": "26.0.1",
+    "Pillow": "12.2.0"
+  },
+  "generaciones": {
+    "ml_parquet": {
+      "status": "generado correctamente después del filtro de ElectrodeID <= 128",
+      "compression": "zstd",
+      "source_csv_modified": false,
+      "files": [
+        {
+          "csv": "neural_sequence_unit_phase.csv",
+          "parquet": "neural_sequence_unit_phase.parquet",
+          "rows": 2158320,
+          "bytes_csv": 439235949,
+          "bytes_parquet": 18980893
+        },
+        {
+          "csv": "neuron_trial_features.csv",
+          "parquet": "neuron_trial_features.parquet",
+          "rows": 968455,
+          "bytes_csv": 277931263,
+          "bytes_parquet": 13714645
+        }
+      ]
+    },
+    "spike_table": {
+      "compression": "zstd",
+      "partition": "session",
+      "spike_columns": "Neuron_*_Data.csv / Spike_n",
+      "time_reference": "First Tap",
+      "filter_electrode_id_max": 128,
+      "source_csv_modified": false,
+      "retained_only_neural_channels": true
+    },
+    "unit_catalog": {
+      "source": "Neuron_*_Data.csv + métricas de calidad previas existentes",
+      "all_units_retained": true,
+      "canal_tipo": "neural (1-128) / analogico (>128)",
+      "fuente_espigas": "NS6"
+    },
+    "dashboard": {
+      "status": "generado localmente; excluido de la lista blanca de Git",
+      "sessions": 111,
+      "units_neural": 6337
+    },
+    "summary": {
+      "status": "generado correctamente",
+      "sessions": 111,
+      "units_neural": 6337,
+      "channel_filter": "ElectrodeID <= 128"
+    },
+    "trial_alignment": {
+      "archivo": "2026/_behavior/trial_alignment.parquet",
+      "filas": 5814,
+      "sesiones": 111,
+      "bytes": 49738,
+      "latencia": "First Tap - yellowsquare_onset",
+      "validacion_central": "107 sesiones, 4828 pares de ensayo finitos; error maximo <0.001 ms"
+    }
+  },
+  "archivos": {
+    "ml_parquet_bytes_total": 32695538,
+    "spike_parquet_bytes_total": 76491992,
+    "unit_catalog_bytes": 238738,
+    "spike_parquet_rows_total": 15071362,
+    "spike_parquet_files": 111,
+    "spike_parquet_max_bytes": 15161329,
+    "ml_filtered_feature_csv_bytes": 277931263,
+    "ml_parquet_rows": {
+      "neural_sequence_unit_phase.parquet": 2158320,
+      "neuron_trial_features.parquet": 968455
+    },
+    "ml_parquet_max_bytes": 18980893,
+    "ml_parquet_max_mib": 18.102,
+    "trial_alignment_bytes": 49738,
+    "trial_alignment_rows": 5814
+  },
+  "sesiones": [
+    {
+      "nombre_local": "20260227_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260227_Gil_4_PSC_RIU_LAP_001",
+      "period": "P3",
+      "spike_rows": 3494,
+      "spike_parquet_bytes": 30365,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260227_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260227_Gil_4_PSC_RIU_LAP_002",
+      "period": "P3",
+      "spike_rows": 909686,
+      "spike_parquet_bytes": 4566999,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260227_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260227_Gil_4_PSC_RIU_LAP_003",
+      "period": "P3",
+      "spike_rows": 8634,
+      "spike_parquet_bytes": 65853,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260227_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260227_Gil_4_PSC_RIU_LAP_004",
+      "period": "P3",
+      "spike_rows": 7504,
+      "spike_parquet_bytes": 54252,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260227_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260227_Gil_4_PSC_RIU_LAP_005",
+      "period": "P3",
+      "spike_rows": 9311,
+      "spike_parquet_bytes": 66480,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260227_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260227_Gil_4_PSC_RIU_LAP_006",
+      "period": "P3",
+      "spike_rows": 5013,
+      "spike_parquet_bytes": 39526,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260303_Gil_1_PSC_LAP_003",
+      "nombre_central": "20260303_Gil_1_PSC_LAP_003",
+      "period": "P4",
+      "spike_rows": 6679,
+      "spike_parquet_bytes": 50176,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260303_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260303_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 213268,
+      "spike_parquet_bytes": 631710,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260303_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260303_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 0,
+      "spike_parquet_bytes": 3247,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260304_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260304_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 3066,
+      "spike_parquet_bytes": 24245,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260304_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260304_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 3646,
+      "spike_parquet_bytes": 31838,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260304_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260304_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 11766,
+      "spike_parquet_bytes": 85901,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260304_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260304_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 30350,
+      "spike_parquet_bytes": 195948,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260304_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260304_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 128496,
+      "spike_parquet_bytes": 707913,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 45505,
+      "spike_parquet_bytes": 209944,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 0,
+      "spike_parquet_bytes": 3247,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 49948,
+      "spike_parquet_bytes": 271806,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 375749,
+      "spike_parquet_bytes": 1787029,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 379410,
+      "spike_parquet_bytes": 1740771,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "spike_rows": 284276,
+      "spike_parquet_bytes": 1071347,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_007",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_007",
+      "period": "P4",
+      "spike_rows": 301349,
+      "spike_parquet_bytes": 1120178,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260305_Gil_4_PSC_RIU_LAP_008",
+      "nombre_central": "20260305_Gil_4_PSC_RIU_LAP_008",
+      "period": "P4",
+      "spike_rows": 292694,
+      "spike_parquet_bytes": 1090529,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260306_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260306_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 70231,
+      "spike_parquet_bytes": 422898,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260306_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260306_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 40382,
+      "spike_parquet_bytes": 256271,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260306_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260306_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 137402,
+      "spike_parquet_bytes": 770328,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260306_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260306_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 116245,
+      "spike_parquet_bytes": 689036,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260306_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260306_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 105984,
+      "spike_parquet_bytes": 605116,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260306_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260306_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "spike_rows": 135453,
+      "spike_parquet_bytes": 768500,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260309_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260309_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 44263,
+      "spike_parquet_bytes": 215406,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260309_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260309_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 3579,
+      "spike_parquet_bytes": 30205,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260309_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260309_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 35530,
+      "spike_parquet_bytes": 175044,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260310_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260310_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 31047,
+      "spike_parquet_bytes": 198418,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260310_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260310_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 10748,
+      "spike_parquet_bytes": 78215,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260310_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260310_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 142193,
+      "spike_parquet_bytes": 806967,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260310_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260310_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 128796,
+      "spike_parquet_bytes": 724773,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260310_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260310_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 126094,
+      "spike_parquet_bytes": 722046,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260310_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260310_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "spike_rows": 87991,
+      "spike_parquet_bytes": 525596,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260311_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260311_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 83293,
+      "spike_parquet_bytes": 486772,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260311_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260311_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 109026,
+      "spike_parquet_bytes": 599168,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260311_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260311_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 249398,
+      "spike_parquet_bytes": 1205127,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260311_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260311_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 166066,
+      "spike_parquet_bytes": 786749,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260311_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260311_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 6305,
+      "spike_parquet_bytes": 48681,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260311_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260311_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "spike_rows": 10636,
+      "spike_parquet_bytes": 75885,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260312_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260312_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 149008,
+      "spike_parquet_bytes": 633276,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260312_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260312_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 91287,
+      "spike_parquet_bytes": 537363,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260312_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260312_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 160315,
+      "spike_parquet_bytes": 824399,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260312_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260312_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 122783,
+      "spike_parquet_bytes": 693478,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260312_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260312_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 48094,
+      "spike_parquet_bytes": 294723,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260312_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260312_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "spike_rows": 8797,
+      "spike_parquet_bytes": 65374,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260313_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260313_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 26093,
+      "spike_parquet_bytes": 165365,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260313_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260313_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 12066,
+      "spike_parquet_bytes": 83032,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260313_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260313_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 19423,
+      "spike_parquet_bytes": 123688,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260318_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260318_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 31704,
+      "spike_parquet_bytes": 203871,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260318_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260318_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 179843,
+      "spike_parquet_bytes": 958125,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260318_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260318_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 136528,
+      "spike_parquet_bytes": 763697,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260318_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260318_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 351678,
+      "spike_parquet_bytes": 1837808,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 89023,
+      "spike_parquet_bytes": 474325,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 153482,
+      "spike_parquet_bytes": 757870,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 228963,
+      "spike_parquet_bytes": 1116053,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 125800,
+      "spike_parquet_bytes": 649220,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 56917,
+      "spike_parquet_bytes": 316948,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "spike_rows": 0,
+      "spike_parquet_bytes": 3247,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_007",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_007",
+      "period": "P4",
+      "spike_rows": 0,
+      "spike_parquet_bytes": 3247,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260319_GIl_4_PSC_RIU_LAP_008",
+      "nombre_central": "20260319_Gil_4_PSC_RIU_LAP_008",
+      "period": "P4",
+      "spike_rows": 91252,
+      "spike_parquet_bytes": 500961,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 18943,
+      "spike_parquet_bytes": 121578,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 11820,
+      "spike_parquet_bytes": 80043,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 312484,
+      "spike_parquet_bytes": 1532578,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 248809,
+      "spike_parquet_bytes": 1256561,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 218624,
+      "spike_parquet_bytes": 1074077,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "spike_rows": 401893,
+      "spike_parquet_bytes": 1963093,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_007",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_007",
+      "period": "P4",
+      "spike_rows": 508037,
+      "spike_parquet_bytes": 2500266,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_008",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_008",
+      "period": "P4",
+      "spike_rows": 284846,
+      "spike_parquet_bytes": 1450860,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260320_Gil_4_PSC_RIU_LAP_009",
+      "nombre_central": "20260320_Gil_4_PSC_RIU_LAP_009",
+      "period": "P4",
+      "spike_rows": 134499,
+      "spike_parquet_bytes": 712470,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260323_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260323_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 114079,
+      "spike_parquet_bytes": 589229,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260323_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260323_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 19434,
+      "spike_parquet_bytes": 111193,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260323_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260323_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 97897,
+      "spike_parquet_bytes": 579772,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260323_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260323_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 13446,
+      "spike_parquet_bytes": 87886,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260323_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260323_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 177239,
+      "spike_parquet_bytes": 941462,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260323_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260323_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "spike_rows": 38239,
+      "spike_parquet_bytes": 223430,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260324_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260324_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 76292,
+      "spike_parquet_bytes": 437249,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260324_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260324_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 55021,
+      "spike_parquet_bytes": 332138,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260324_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260324_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 127567,
+      "spike_parquet_bytes": 730784,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260324_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260324_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 198090,
+      "spike_parquet_bytes": 1099910,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260324_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260324_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 62820,
+      "spike_parquet_bytes": 387980,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260324_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260324_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "spike_rows": 130383,
+      "spike_parquet_bytes": 749251,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 473,
+      "spike_parquet_bytes": 8365,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 154856,
+      "spike_parquet_bytes": 802767,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 161439,
+      "spike_parquet_bytes": 828547,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 93287,
+      "spike_parquet_bytes": 420553,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 24198,
+      "spike_parquet_bytes": 150959,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_007",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_007",
+      "period": "P4",
+      "spike_rows": 19594,
+      "spike_parquet_bytes": 103913,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_008",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_008",
+      "period": "P4",
+      "spike_rows": 76564,
+      "spike_parquet_bytes": 399434,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260325_Gil_4_PSC_RIU_LAP_009",
+      "nombre_central": "20260325_Gil_4_PSC_RIU_LAP_009",
+      "period": "P4",
+      "spike_rows": 30554,
+      "spike_parquet_bytes": 165185,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 74992,
+      "spike_parquet_bytes": 350478,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 19419,
+      "spike_parquet_bytes": 112566,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 109777,
+      "spike_parquet_bytes": 597325,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 95772,
+      "spike_parquet_bytes": 558539,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 49342,
+      "spike_parquet_bytes": 292604,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_006",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_006",
+      "period": "P4",
+      "spike_rows": 113545,
+      "spike_parquet_bytes": 633013,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_007",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_007",
+      "period": "P4",
+      "spike_rows": 75353,
+      "spike_parquet_bytes": 424614,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_008",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_008",
+      "period": "P4",
+      "spike_rows": 3021211,
+      "spike_parquet_bytes": 15161329,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260326_Gil_4_PSC_RIU_LAP_009",
+      "nombre_central": "20260326_Gil_4_PSC_RIU_LAP_009",
+      "period": "P4",
+      "spike_rows": 27554,
+      "spike_parquet_bytes": 159525,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260327_Gil_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260327_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 7435,
+      "spike_parquet_bytes": 54644,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260327_Gil_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260327_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 18988,
+      "spike_parquet_bytes": 130435,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260327_Gil_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260327_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 11171,
+      "spike_parquet_bytes": 78224,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260327_Gil_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260327_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 10486,
+      "spike_parquet_bytes": 71300,
+      "md5": null
+    },
+    {
+      "nombre_local": "20260327_Gil_4_PSC_RIU_LAP_005",
+      "nombre_central": "20260327_Gil_4_PSC_RIU_LAP_005",
+      "period": "P4",
+      "spike_rows": 8358,
+      "spike_parquet_bytes": 58238,
+      "md5": null
+    },
+    {
+      "nombre_local": "20261603_GIL_4_PSC_RIU_LAP_001",
+      "nombre_central": "20260316_Gil_4_PSC_RIU_LAP_001",
+      "period": "P4",
+      "spike_rows": 199468,
+      "spike_parquet_bytes": 881348,
+      "md5": null
+    },
+    {
+      "nombre_local": "20261603_GIL_4_PSC_RIU_LAP_002",
+      "nombre_central": "20260316_Gil_4_PSC_RIU_LAP_002",
+      "period": "P4",
+      "spike_rows": 221829,
+      "spike_parquet_bytes": 1072737,
+      "md5": null
+    },
+    {
+      "nombre_local": "20261603_GIL_4_PSC_RIU_LAP_003",
+      "nombre_central": "20260316_Gil_4_PSC_RIU_LAP_003",
+      "period": "P4",
+      "spike_rows": 172487,
+      "spike_parquet_bytes": 790369,
+      "md5": null
+    },
+    {
+      "nombre_local": "20261603_GIL_4_PSC_RIU_LAP_004",
+      "nombre_central": "20260316_Gil_4_PSC_RIU_LAP_004",
+      "period": "P4",
+      "spike_rows": 29186,
+      "spike_parquet_bytes": 176596,
+      "md5": null
+    }
+  ],
+  "TODO(Bruno)": "No se calcularon MD5 de las fuentes NS6. Calcularlos si se requieren para trazabilidad.",
+  "estado_regeneracion": {
+    "summary": "generado: 111 sesiones, 6337 unidades neurales",
+    "ml": "generado correctamente: features, secuencias, decodificación y PCA filtrados a ElectrodeID <= 128",
+    "dashboard": "generado localmente; no publicado porque enlaza a figuras no incluidas"
+  },
+  "canales": {
+    "criterio": "ElectrodeID 1-128 neural; >128 excluido del análisis",
+    "evidencia": "cabecera NS6 20260227_Gil_4_PSC_RIU_LAP_001.ns6 leída 2026-11-26; 67 canales; IDs neurales presentes 1-32 y 97-128; 257-259 ainp1-ainp3, mV"
+  },
+  "codigo_modificado_sin_commit": true,
+  "nota_commit": "Los artefactos analíticos fueron generados desde el árbol de trabajo con cambios locales de rutas y filtro de canales; todavía no hay commit de esos cambios."
+}
