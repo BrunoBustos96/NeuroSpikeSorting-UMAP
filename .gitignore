@@ -9,6 +9,8 @@ __pycache__/
 **/__pycache__/
 **/.DS_Store
 docs/documento_neuroeducacion_*.docx
+# Adjuntos de correo conservados solo como referencia local; contienen rutas locales y bibliotecas sin licencia verificada.
+docs/ArchivosOriginales/
 config/rutas.toml
 
 # Bibliotecas Blackrock con licencia pendiente

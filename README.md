@@ -1,8 +1,8 @@
 # NeuroSpikeSorting-UMAP
 
-Pipeline para procesar registros Blackrock (`.nev`/`.ns6`) de macaco: detección de espigas, spike sorting no supervisado con UMAP + HDBSCAN y análisis de LFP con wavelets. El proyecto integra resultados conductuales y análisis poblacionales para su intercambio por archivos con NeuroBehaviorAnalysis.
+NeuroSpikeSorting-UMAP procesa registros crónicos de macaco del Merchant Lab, INB-UNAM, con una versión del pipeline híbrido que Lucas Bayones y su equipo adaptaron para nuestros datos. Se configura para usar espigas detectadas por Blackrock en `.nev` o detectarlas fuera de línea desde la señal cruda `.ns6`. Con NS6 también extrae LFP y genera espectrogramas CWT promediados por clase a partir de los ensayos y marcas de tiempo de archivos `.mat`; la lectura de NS6 grandes se pagina mediante la biblioteca Blackrock. El sorting agrupa las formas de onda con UMAP + HDBSCAN.
 
-Descripción: Spike sorting con UMAP + HDBSCAN y análisis de LFP/conducta en registros crónicos de macaco (Merchant Lab, INB-UNAM).
+Esta copia incorpora adaptaciones posteriores para nuestro análisis: alineación a `First Tap`, selección y resumen de ensayos, análisis de conducta y timing, ML de trayectorias poblacionales, auditoría y dashboard. NeuroBehaviorAnalysis consume los resultados mediante archivos, sin importar módulos de este proyecto.
 
 ## Basado en
 
@@ -10,16 +10,18 @@ Suárez-Barrera D, Bayones L, Encinas-Rodríguez N, Parra S, Monroy V, Pujalte S
 
 El código base y sus notas de uso se atribuyen a Lucas Bayones y colaboradores del IFC-UNAM. Las “Notas de Lucas” conservadas del documento de uso se distinguen como notas atribuidas; la procedencia exacta archivo por archivo sigue pendiente de comparación con el depósito de Zenodo.
 
-## Qué es del original y qué se agregó
+## Qué se recibió y qué se agregó
 
-La copia del registro Zenodo no pudo verificarse en esta sesión. No se asigna una procedencia por semejanza de nombres: la clasificación de cada script queda como **TODO(Bruno)** hasta comparar su contenido con el depósito.
+El 8 de abril de 2026, Lucas Bayones envió a Hugo y Adriana el script y la guía en PDF incluidos entre los adjuntos originales. En su mensaje indicó que él y su equipo habían adaptado el pipeline para estos datos. El PDF identifica a Lucas Bayones como autor y contiene una sección “Nota de Lucas”, conservada con atribución en [la guía convertida](docs/README_PIPELINE_ORIGINAL.md).
 
-| Script | Clasificación frente al original |
+La comparación directa confirma que el `sorting_Hugo_v2.py` actual difiere ampliamente del archivo adjunto: se cambiaron el evento de alineación y las ventanas, se añadieron opciones de selección de ensayos y se expandieron los productos de análisis. Por eso se describe como una adaptación recibida y posteriormente ampliada para el proyecto. La comparación con el código de Zenodo aún no se ha verificado; tampoco hay historial por autor que permita asignar cada cambio posterior a una persona.
+
+| Archivo o grupo de scripts | Procedencia conocida y cambios |
 |---|---|
-| `sorting_Hugo_v2.py` | TODO(Bruno): determinar si es original o adaptado y comparar con Zenodo; es el punto de entrada local del pipeline. |
-| `audit_pipeline_outputs.py`, `audit_post_tap_coverage.py`, `build_behavior_timing_analysis.py`, `build_neural_ml_analysis.py`, `build_results_dashboard.py`, `list_missing_sessions_2026.py`, `plot_cluster_waveforms.py`, `regenerate_rasters_from_outputs.py`, `summarize_pipeline_outputs.py` | TODO(Bruno): clasificar cada archivo como original, adaptado o nuevo tras cotejarlo con Zenodo; en este repositorio cumplen funciones de auditoría, resumen, conducta/timing, análisis poblacional, dashboard y utilidades. |
+| `sorting_Hugo_v2.py` | Adaptación enviada para nuestros datos y ampliada después para el proyecto; cotejo con Zenodo y atribución de los cambios posteriores pendientes. |
+| `audit_pipeline_outputs.py`, `audit_post_tap_coverage.py`, `build_behavior_timing_analysis.py`, `build_neural_ml_analysis.py`, `build_results_dashboard.py`, `list_missing_sessions_2026.py`, `plot_cluster_waveforms.py`, `regenerate_rasters_from_outputs.py`, `summarize_pipeline_outputs.py` | Herramientas añadidas para resumen, conducta/timing, análisis poblacional, dashboard y auditoría; el cotejo archivo por archivo con Zenodo sigue pendiente. |
 | `rutas_pipeline.py`, `canales.py`, `sanitize_audit_paths.py` | Nuevos archivos de este repositorio. |
-| `brpylib.py`, `brMiscFxns.py` | No se incluyen: están excluidos por licencia pendiente. TODO(Bruno): confirmar procedencia y permiso de redistribución. |
+| `brpylib.py`, `brMiscFxns.py` | Adjuntos del correo con cabeceras que los atribuyen a Blackrock Microsystems; no se incluyen mientras la licencia y los términos de redistribución estén sin verificar. |
 
 ## Parámetros del artículo frente a este pipeline
 
@@ -81,6 +83,7 @@ La descripción de las tablas que se intercambian, el ancla temporal `First Tap`
 - Comparar el código de este repositorio archivo por archivo con el depósito de Zenodo.
 - Confirmar la licencia del código base y definir la licencia del repositorio.
 - Verificar los términos de redistribución y la atribución de `brpylib.py` y `brMiscFxns.py`.
+- Precisar quién hizo cada modificación local posterior al script enviado en abril de 2026 y confirmar permiso para redistribuir esa adaptación.
 - Calcular MD5 de las fuentes NS6 si se requiere completar su trazabilidad.
 - Resolver la correspondencia entre unidades UMAP, Kilosort y unidades online.
 
