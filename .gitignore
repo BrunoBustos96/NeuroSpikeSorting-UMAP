@@ -72,3 +72,15 @@ scripts/brMiscFxns.py
 **/*.ns6
 **/*.mat
 **/*.dat
+
+# Excepción autorizada: resultados de e14 para la sesión 20260320 LAP_007.
+!/data/02_resultados_primarios/2026/20260320_Gil_4_PSC_RIU_LAP_007/e14/
+!/data/02_resultados_primarios/2026/20260320_Gil_4_PSC_RIU_LAP_007/e14/Waveforms.csv
+!/data/02_resultados_primarios/2026/20260320_Gil_4_PSC_RIU_LAP_007/e14/STime.csv
+!/data/02_resultados_primarios/2026/20260320_Gil_4_PSC_RIU_LAP_007/e14/STrial.csv
+!/data/02_resultados_primarios/2026/20260320_Gil_4_PSC_RIU_LAP_007/e14/Unsupervised_UMAP/
+!/data/02_resultados_primarios/2026/20260320_Gil_4_PSC_RIU_LAP_007/e14/Unsupervised_UMAP/labels_umap.npy
+!/data/02_resultados_primarios/2026/20260320_Gil_4_PSC_RIU_LAP_007/e14/Unsupervised_UMAP/UMAP_Space.png
+!/data/02_resultados_primarios/2026/20260320_Gil_4_PSC_RIU_LAP_007/e14/Unsupervised_UMAP/WaveformClusters.png
+!/data/02_resultados_primarios/2026/20260320_Gil_4_PSC_RIU_LAP_007/e14/Unsupervised_UMAP/Neuron_[2467]_*.csv
+!/data/02_resultados_primarios/2026/20260320_Gil_4_PSC_RIU_LAP_007/e14/Unsupervised_UMAP/Neuron_[2467]_*.png

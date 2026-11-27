@@ -1,0 +1,191 @@
+Neuron,Trial,Trial_Original_Idx,Class,Condition,StrictCorrect,CompleteTrial,TrialOutcome,TrialSelectionMode,Epoch,EpochStartRelS,EpochEndRelS,EpochDurationS,SpikeCount,FiringRateHz
+4,1,0,1,PSC_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.8239666666666672,2.176033333333333,8,3.676414270614728
+4,1,0,1,PSC_550,True,True,correct,correct,Estimulo a primer tap,-1.8239666666666672,0.0,1.8239666666666672,5,2.7412781666331614
+4,1,0,1,PSC_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,4,8.0
+4,1,0,1,PSC_550,True,True,correct,correct,Secuencia motora,0.0,2.0797333333333334,2.0797333333333334,4,1.9233235030132068
+4,1,0,1,PSC_550,True,True,correct,correct,Post ultimo tap,2.0797333333333334,2.5797333333333334,0.5,1,2.0
+4,2,1,1,PSC_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.8438999999999979,2.156100000000002,6,2.7828022818978684
+4,2,1,1,PSC_550,True,True,correct,correct,Estimulo a primer tap,-1.8438999999999979,0.0,1.8438999999999979,3,1.6269862790823817
+4,2,1,1,PSC_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,2,1,1,PSC_550,True,True,correct,correct,Secuencia motora,0.0,2.0673333333333304,2.0673333333333304,4,1.9348597226701092
+4,2,1,1,PSC_550,True,True,correct,correct,Post ultimo tap,2.0673333333333304,2.5673333333333304,0.5,2,4.0
+4,4,3,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.730333333333327,1.269666666666673,11,8.66369125754787
+4,4,3,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.730333333333327,0.0,2.730333333333327,10,3.662556464412168
+4,4,3,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,0,0.0
+4,4,3,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.3945000000000007,3.3945000000000007,20,5.89188392988658
+4,4,3,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.3945000000000007,3.8945000000000007,0.5,0,0.0
+4,5,4,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.6396666666666704,1.3603333333333296,0,0.0
+4,5,4,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.6396666666666704,0.0,2.6396666666666704,2,0.7576714231594888
+4,5,4,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,0,0.0
+4,5,4,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.470333333333329,3.470333333333329,12,3.4578810873115016
+4,5,4,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.470333333333329,3.970333333333329,0.5,1,2.0
+4,6,5,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.6457333333333253,1.3542666666666747,6,4.43044205966326
+4,6,5,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.6457333333333253,0.0,2.6457333333333253,4,1.5118681650960082
+4,6,5,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,6,5,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.343666666666678,3.343666666666678,14,4.187020237264465
+4,6,5,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.343666666666678,3.843666666666678,0.5,3,6.0
+4,7,6,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.730099999999993,1.269900000000007,1,0.7874635798094295
+4,7,6,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.730099999999993,0.0,2.730099999999993,5,1.8314347459800053
+4,7,6,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,7,6,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.177833333333311,3.177833333333311,3,0.944039439869939
+4,7,6,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.177833333333311,3.677833333333311,0.5,2,4.0
+4,8,7,1,PSC_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.8920999999999992,2.1079000000000008,5,2.372029033635371
+4,8,7,1,PSC_550,True,True,correct,correct,Estimulo a primer tap,-1.8920999999999992,0.0,1.8920999999999992,1,0.5285132921092968
+4,8,7,1,PSC_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,2,4.0
+4,8,7,1,PSC_550,True,True,correct,correct,Secuencia motora,0.0,2.03540000000001,2.03540000000001,5,2.45651960302642
+4,8,7,1,PSC_550,True,True,correct,correct,Post ultimo tap,2.03540000000001,2.53540000000001,0.5,2,4.0
+4,9,8,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.6848333333333443,1.3151666666666557,5,3.8017995184387594
+4,9,8,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.6848333333333443,0.0,2.6848333333333443,13,4.842013781116126
+4,9,8,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,3,6.0
+4,9,8,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.381866666666653,3.381866666666653,15,4.435420280712839
+4,9,8,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.381866666666653,3.881866666666653,0.5,1,2.0
+4,12,11,1,PSC_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.9344333333333452,2.065566666666655,7,3.3889005438378685
+4,12,11,1,PSC_550,True,True,correct,correct,Estimulo a primer tap,-1.9344333333333452,0.0,1.9344333333333452,16,8.271156066375976
+4,12,11,1,PSC_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,3,6.0
+4,12,11,1,PSC_550,True,True,correct,correct,Secuencia motora,0.0,1.8993999999999858,1.8993999999999858,6,3.1588922817732152
+4,12,11,1,PSC_550,True,True,correct,correct,Post ultimo tap,1.8993999999999858,2.3993999999999858,0.5,1,2.0
+4,13,12,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.655000000000001,1.3449999999999989,5,3.717472118959111
+4,13,12,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.655000000000001,0.0,2.655000000000001,8,3.013182674199622
+4,13,12,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,3,6.0
+4,13,12,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.180999999999983,3.180999999999983,14,4.401131719585059
+4,13,12,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.180999999999983,3.680999999999983,0.5,0,0.0
+4,14,13,1,PSC_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.8832999999999913,2.1167000000000087,3,1.4173005149525146
+4,14,13,1,PSC_550,True,True,correct,correct,Estimulo a primer tap,-1.8832999999999913,0.0,1.8832999999999913,7,3.716879944777801
+4,14,13,1,PSC_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,0,0.0
+4,14,13,1,PSC_550,True,True,correct,correct,Secuencia motora,0.0,2.0,2.0,2,1.0
+4,14,13,1,PSC_550,True,True,correct,correct,Post ultimo tap,2.0,2.5,0.5,1,2.0
+4,16,15,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.721066666666644,1.278933333333356,1,0.7819015846538644
+4,16,15,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.721066666666644,0.0,2.721066666666644,16,5.880047040376372
+4,16,15,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,0,0.0
+4,16,15,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.3178999999999803,3.3178999999999803,4,1.2055818439374375
+4,16,15,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.3178999999999803,3.8178999999999803,0.5,0,0.0
+4,18,17,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.845799999999997,1.154200000000003,7,6.064806792583592
+4,18,17,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.845799999999997,0.0,2.845799999999997,15,5.270925574530893
+4,18,17,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,2,4.0
+4,18,17,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.481533333333374,3.481533333333374,12,3.4467571759569138
+4,18,17,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.481533333333374,3.981533333333374,0.5,0,0.0
+4,19,18,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.6570999999999856,1.3429000000000144,2,1.4893141708243194
+4,19,18,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.6570999999999856,0.0,2.6570999999999856,3,1.1290504685559506
+4,19,18,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,19,18,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.261066666666693,3.261066666666693,11,3.3731294463978796
+4,19,18,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.261066666666693,3.761066666666693,0.5,0,0.0
+4,20,19,1,PSC_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.8390999999999735,2.1609000000000265,7,3.2393909944929957
+4,20,19,1,PSC_550,True,True,correct,correct,Estimulo a primer tap,-1.8390999999999735,0.0,1.8390999999999735,8,4.349953781741132
+4,20,19,1,PSC_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,2,4.0
+4,20,19,1,PSC_550,True,True,correct,correct,Secuencia motora,0.0,2.0731000000000392,2.0731000000000392,5,2.4118469924267547
+4,20,19,1,PSC_550,True,True,correct,correct,Post ultimo tap,2.0731000000000392,2.5731000000000392,0.5,0,0.0
+4,23,22,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.507166666666649,1.4928333333333512,4,2.679468572066508
+4,23,22,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.507166666666649,0.0,2.507166666666649,6,2.393139666289986
+4,23,22,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,4,8.0
+4,23,22,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.4017000000000053,3.4017000000000053,10,2.939706617279591
+4,23,22,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.4017000000000053,3.9017000000000053,0.5,1,2.0
+4,24,23,1,PSC_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.8799333333333266,2.1200666666666734,6,2.8300996823999154
+4,24,23,1,PSC_550,True,True,correct,correct,Estimulo a primer tap,-1.8799333333333266,0.0,1.8799333333333266,3,1.5958012695485713
+4,24,23,1,PSC_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,4,8.0
+4,24,23,1,PSC_550,True,True,correct,correct,Secuencia motora,0.0,2.079966666666678,2.079966666666678,14,6.730877097389344
+4,24,23,1,PSC_550,True,True,correct,correct,Post ultimo tap,2.079966666666678,2.579966666666678,0.5,0,0.0
+4,25,24,1,PSC_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.8774666666666349,2.122533333333365,6,2.826810729317126
+4,25,24,1,PSC_550,True,True,correct,correct,Estimulo a primer tap,-1.8774666666666349,0.0,1.8774666666666349,10,5.326326255237644
+4,25,24,1,PSC_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,3,6.0
+4,25,24,1,PSC_550,True,True,correct,correct,Secuencia motora,0.0,1.953233333333344,1.953233333333344,9,4.607744423775936
+4,25,24,1,PSC_550,True,True,correct,correct,Post ultimo tap,1.953233333333344,2.453233333333344,0.5,2,4.0
+4,26,25,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.7018999999999664,1.2981000000000336,2,1.5407133502811403
+4,26,25,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.7018999999999664,0.0,2.7018999999999664,12,4.44131907176437
+4,26,25,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,2,4.0
+4,26,25,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.340466666666657,3.340466666666657,18,5.3884686770311685
+4,26,25,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.340466666666657,3.840466666666657,0.5,0,0.0
+4,28,27,1,PSC_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.8806666666666843,2.1193333333333157,10,4.718464926077422
+4,28,27,1,PSC_550,True,True,correct,correct,Estimulo a primer tap,-1.8806666666666843,0.0,1.8806666666666843,4,2.1269053527117845
+4,28,27,1,PSC_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,2,4.0
+4,28,27,1,PSC_550,True,True,correct,correct,Secuencia motora,0.0,1.9241999999999848,1.9241999999999848,7,3.6378754807192886
+4,28,27,1,PSC_550,True,True,correct,correct,Post ultimo tap,1.9241999999999848,2.424199999999985,0.5,0,0.0
+4,30,29,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.7309000000000196,1.2690999999999804,3,2.3638799149003598
+4,30,29,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.7309000000000196,0.0,2.7309000000000196,14,5.126515068292467
+4,30,29,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,30,29,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.4104666666666503,3.4104666666666503,16,4.691440076626877
+4,30,29,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.4104666666666503,3.9104666666666503,0.5,0,0.0
+4,31,30,2,PSC_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.5481999999999516,1.4518000000000484,1,0.6888001102079947
+4,31,30,2,PSC_850,True,True,correct,correct,Estimulo a primer tap,-2.5481999999999516,0.0,2.5481999999999516,4,1.5697354995683526
+4,31,30,2,PSC_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,2,4.0
+4,31,30,2,PSC_850,True,True,correct,correct,Secuencia motora,0.0,3.3783333333333303,3.3783333333333303,13,3.8480513073507683
+4,31,30,2,PSC_850,True,True,correct,correct,Post ultimo tap,3.3783333333333303,3.8783333333333303,0.5,3,6.0
+4,33,32,4,RIU_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.288533333333305,1.711466666666695,2,1.1685883452788839
+4,33,32,4,RIU_850,True,True,correct,correct,Estimulo a primer tap,-2.288533333333305,0.0,2.288533333333305,6,2.621766487998168
+4,33,32,4,RIU_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,33,32,4,RIU_850,True,True,correct,correct,Secuencia motora,0.0,0.9745666666667034,0.9745666666667034,1,1.026097068782668
+4,33,32,4,RIU_850,True,True,correct,correct,Post ultimo tap,0.9745666666667034,1.4745666666667034,0.5,0,0.0
+4,34,33,4,RIU_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.37736666666666,1.62263333333334,4,2.4651287002608826
+4,34,33,4,RIU_850,True,True,correct,correct,Estimulo a primer tap,-2.37736666666666,0.0,2.37736666666666,5,2.103167370059315
+4,34,33,4,RIU_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,34,33,4,RIU_850,True,True,correct,correct,Secuencia motora,0.0,0.9450999999999681,0.9450999999999681,2,2.116178182203013
+4,34,33,4,RIU_850,True,True,correct,correct,Post ultimo tap,0.9450999999999681,1.445099999999968,0.5,1,2.0
+4,35,34,3,RIU_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.6722666666666441,2.327733333333356,7,3.0072173215717433
+4,35,34,3,RIU_550,True,True,correct,correct,Estimulo a primer tap,-1.6722666666666441,0.0,1.6722666666666441,1,0.5979907510763914
+4,35,34,3,RIU_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,35,34,3,RIU_550,True,True,correct,correct,Secuencia motora,0.0,0.563000000000045,0.563000000000045,2,3.5523978685609947
+4,35,34,3,RIU_550,True,True,correct,correct,Post ultimo tap,0.563000000000045,1.063000000000045,0.5,0,0.0
+4,36,35,3,RIU_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.8553666666666118,2.1446333333333882,5,2.3314008610639916
+4,36,35,3,RIU_550,True,True,correct,correct,Estimulo a primer tap,-1.8553666666666118,0.0,1.8553666666666118,5,2.6948851080649727
+4,36,35,3,RIU_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,36,35,3,RIU_550,True,True,correct,correct,Secuencia motora,0.0,0.5416333333333796,0.5416333333333796,1,1.8462674626129263
+4,36,35,3,RIU_550,True,True,correct,correct,Post ultimo tap,0.5416333333333796,1.0416333333333796,0.5,0,0.0
+4,37,36,4,RIU_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.2864666666666835,1.7135333333333165,11,6.419484106913653
+4,37,36,4,RIU_850,True,True,correct,correct,Estimulo a primer tap,-2.2864666666666835,0.0,2.2864666666666835,10,4.373560369711605
+4,37,36,4,RIU_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,37,36,4,RIU_850,True,True,correct,correct,Secuencia motora,0.0,0.8581666666666479,0.8581666666666479,3,3.4958244319286065
+4,37,36,4,RIU_850,True,True,correct,correct,Post ultimo tap,0.8581666666666479,1.3581666666666479,0.5,2,4.0
+4,38,37,3,RIU_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.8256000000000085,2.1743999999999915,15,6.898454746136893
+4,38,37,3,RIU_550,True,True,correct,correct,Estimulo a primer tap,-1.8256000000000085,0.0,1.8256000000000085,6,3.286590709903578
+4,38,37,3,RIU_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,2,4.0
+4,38,37,3,RIU_550,True,True,correct,correct,Secuencia motora,0.0,0.5151666666666301,0.5151666666666301,2,3.882238757683873
+4,38,37,3,RIU_550,True,True,correct,correct,Post ultimo tap,0.5151666666666301,1.0151666666666301,0.5,1,2.0
+4,39,38,4,RIU_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.4951333333332855,1.5048666666667145,7,4.651574890355587
+4,39,38,4,RIU_850,True,True,correct,correct,Estimulo a primer tap,-2.4951333333332855,0.0,2.4951333333332855,9,3.6070216688487613
+4,39,38,4,RIU_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,0,0.0
+4,39,38,4,RIU_850,True,True,correct,correct,Secuencia motora,0.0,0.9393000000000029,0.9393000000000029,0,0.0
+4,39,38,4,RIU_850,True,True,correct,correct,Post ultimo tap,0.9393000000000029,1.439300000000003,0.5,0,0.0
+4,40,39,3,RIU_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.6677666666666369,2.332233333333363,12,5.145282776165841
+4,40,39,3,RIU_550,True,True,correct,correct,Estimulo a primer tap,-1.6677666666666369,0.0,1.6677666666666369,3,1.7988127835628807
+4,40,39,3,RIU_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,40,39,3,RIU_550,True,True,correct,correct,Secuencia motora,0.0,0.5455333333333101,0.5455333333333101,1,1.833068556764101
+4,40,39,3,RIU_550,True,True,correct,correct,Post ultimo tap,0.5455333333333101,1.04553333333331,0.5,0,0.0
+4,43,42,4,RIU_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.2730999999999995,1.7269000000000005,10,5.790723261335339
+4,43,42,4,RIU_850,True,True,correct,correct,Estimulo a primer tap,-2.2730999999999995,0.0,2.2730999999999995,7,3.0794949628260975
+4,43,42,4,RIU_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,43,42,4,RIU_850,True,True,correct,correct,Secuencia motora,0.0,0.9151999999999703,0.9151999999999703,1,1.0926573426573782
+4,43,42,4,RIU_850,True,True,correct,correct,Post ultimo tap,0.9151999999999703,1.4151999999999703,0.5,0,0.0
+4,45,44,4,RIU_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.1789999999999736,1.8210000000000264,7,3.8440417353102134
+4,45,44,4,RIU_850,True,True,correct,correct,Estimulo a primer tap,-2.1789999999999736,0.0,2.1789999999999736,5,2.2946305644791467
+4,45,44,4,RIU_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,0,0.0
+4,45,44,4,RIU_850,True,True,correct,correct,Secuencia motora,0.0,0.9489999999999554,0.9489999999999554,1,1.0537407797682266
+4,45,44,4,RIU_850,True,True,correct,correct,Post ultimo tap,0.9489999999999554,1.4489999999999554,0.5,2,4.0
+4,46,45,3,RIU_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.6223666666666077,2.3776333333333923,4,1.6823451891936942
+4,46,45,3,RIU_550,True,True,correct,correct,Estimulo a primer tap,-1.6223666666666077,0.0,1.6223666666666077,6,3.698300836227046
+4,46,45,3,RIU_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,0,0.0
+4,46,45,3,RIU_550,True,True,correct,correct,Secuencia motora,0.0,0.5146000000000868,0.5146000000000868,0,0.0
+4,46,45,3,RIU_550,True,True,correct,correct,Post ultimo tap,0.5146000000000868,1.0146000000000868,0.5,0,0.0
+4,47,46,4,RIU_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.225599999999986,1.7744000000000142,2,1.127141568981055
+4,47,46,4,RIU_850,True,True,correct,correct,Estimulo a primer tap,-2.225599999999986,0.0,2.225599999999986,4,1.7972681524083507
+4,47,46,4,RIU_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,47,46,4,RIU_850,True,True,correct,correct,Secuencia motora,0.0,0.936966666666649,0.936966666666649,2,2.1345476537764108
+4,47,46,4,RIU_850,True,True,correct,correct,Post ultimo tap,0.936966666666649,1.436966666666649,0.5,1,2.0
+4,48,47,4,RIU_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.323066666666591,1.6769333333334089,0,0.0
+4,48,47,4,RIU_850,True,True,correct,correct,Estimulo a primer tap,-2.323066666666591,0.0,2.323066666666591,0,0.0
+4,48,47,4,RIU_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,3,6.0
+4,48,47,4,RIU_850,True,True,correct,correct,Secuencia motora,0.0,0.8843333333333021,0.8843333333333021,4,4.523181304184102
+4,48,47,4,RIU_850,True,True,correct,correct,Post ultimo tap,0.8843333333333021,1.384333333333302,0.5,0,0.0
+4,51,50,4,RIU_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.3915666666666766,1.6084333333333234,7,4.352061011750592
+4,51,50,4,RIU_850,True,True,correct,correct,Estimulo a primer tap,-2.3915666666666766,0.0,2.3915666666666766,10,4.1813594993518715
+4,51,50,4,RIU_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,51,50,4,RIU_850,True,True,correct,correct,Secuencia motora,0.0,0.850400000000036,0.850400000000036,4,4.703668861711936
+4,51,50,4,RIU_850,True,True,correct,correct,Post ultimo tap,0.850400000000036,1.350400000000036,0.5,0,0.0
+4,52,51,3,RIU_550,True,True,correct,correct,Basal pre-estimulo,-4.0,-1.7297999999999547,2.2702000000000453,10,4.40489824685041
+4,52,51,3,RIU_550,True,True,correct,correct,Estimulo a primer tap,-1.7297999999999547,0.0,1.7297999999999547,2,1.156203029251967
+4,52,51,3,RIU_550,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,1,2.0
+4,52,51,3,RIU_550,True,True,correct,correct,Secuencia motora,0.0,0.5384999999999991,0.5384999999999991,1,1.8570102135561777
+4,52,51,3,RIU_550,True,True,correct,correct,Post ultimo tap,0.5384999999999991,1.038499999999999,0.5,0,0.0
+4,53,52,4,RIU_850,True,True,correct,correct,Basal pre-estimulo,-4.0,-2.2627666666666073,1.7372333333333927,5,2.8781395705814776
+4,53,52,4,RIU_850,True,True,correct,correct,Estimulo a primer tap,-2.2627666666666073,0.0,2.2627666666666073,6,2.651621171722003
+4,53,52,4,RIU_850,True,True,correct,correct,Respuesta tap 0-500ms,0.0,0.5,0.5,0,0.0
+4,53,52,4,RIU_850,True,True,correct,correct,Secuencia motora,0.0,0.860933333333378,0.860933333333378,2,2.323060244695559
+4,53,52,4,RIU_850,True,True,correct,correct,Post ultimo tap,0.860933333333378,1.360933333333378,0.5,1,2.0

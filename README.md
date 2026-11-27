@@ -72,7 +72,7 @@ La corrida de sorting no forma parte de la preparación de esta versión del rep
 
 ## Datos y resultados
 
-Consulta [data/LEEME.md](data/LEEME.md) para las etapas de datos, reglas de publicación y salidas conservadas. Los datos crudos no se distribuyen sin autorización y están sujetos a las políticas del Merchant Lab, INB-UNAM. Los archivos voluminosos regenerables y los resultados individuales originales permanecen ignorados por Git.
+Consulta [data/LEEME.md](data/LEEME.md) para las etapas de datos, reglas de publicación y salidas conservadas. Los datos crudos no se distribuyen sin autorización y están sujetos a las políticas del Merchant Lab, INB-UNAM. Los archivos voluminosos regenerables y los resultados individuales originales permanecen ignorados por Git, salvo la excepción autorizada de e14 descrita en [docs/PIPELINE_2026.md](docs/PIPELINE_2026.md).
 
 ## Interfaz conductual
 

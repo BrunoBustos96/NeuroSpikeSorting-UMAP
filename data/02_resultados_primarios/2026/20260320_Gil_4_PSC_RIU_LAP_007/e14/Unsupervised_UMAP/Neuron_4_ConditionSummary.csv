@@ -1,0 +1,5 @@
+Class,Condition,n_selected_trials,n_strict_correct,n_complete_trials,n_with_first_tap,n_correct_trials,status,trial_selection_mode
+1,PSC_550,9,9,9,9,9,LOW_N_LT_10,correct
+2,PSC_850,13,13,13,13,13,OK,correct
+3,RIU_550,6,6,6,6,6,LOW_N_LT_10,correct
+4,RIU_850,10,10,10,10,10,OK,correct
